@@ -5,6 +5,9 @@ All Enchantments follow the same format
 * Name: Human Readable identifier. This shows in GUI.
 * Power: int32 value for the strength of the enchantment.
 
+***
+
+
 **Chilling**: 
 * Code: "chilling"
 * Name: "Chilling"
