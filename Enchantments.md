@@ -1,5 +1,3 @@
-# Enchantments
-
 All Enchantments follow the same format
 * Code: In-game identifier for the enchantment
 * Name: Human Readable identifier. This shows in GUI.
