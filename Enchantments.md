@@ -10,7 +10,7 @@ All Enchantments follow the same format
 * Code: "chilling"
 * Name: "Chilling"
 * Power: (int32) Multiplies the strength of the effect
-* Effect: The target becomes very cold until warmed up again.
+* Effect: Reduces the target's body temp to -10°.
 
 **Death**:
 * Code: "death"
