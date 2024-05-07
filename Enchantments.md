@@ -12,19 +12,19 @@ All Enchantments follow the same format
 * Power: (int32) Multiplies the strength of the effect.
 * Effect: Reduces the target's body temp to -10°.
 
-**Death**:
+**Death**: (Not Available Yet)
 * Code: "death"
 * Name: "Death"
 * Power: (int32) Multiplies the chance that the effect will take hold.
 * Effect: On hit, the target must make a save or die.
 
-**Harming**:
+**Harming**: (Not Available Yet)
 * Code: "harming"
 * Name: "Harming"
 * Power: (int32) Multiplies the strength of the effect.
 * Effect: The target takes un-mitigatable damage.
 
-**Healing**:
+**Healing**: (Not Available Yet)
 * Code: "healing"
 * Name: "Healing"
 * Power: (int32) Multiplies the strength of the effect.
@@ -36,7 +36,7 @@ All Enchantments follow the same format
 * Power: (int32) Multiplies the chance that the effect will take hold.
 * Effect: The target ignites in flame, taking damage over time.
 
-**Knockback**:
+**Knockback**: (Not Available Yet)
 * Code: "knockback"
 * Name: "Knockback"
 * Power: (int32) Multiplies the strength of the effect.
