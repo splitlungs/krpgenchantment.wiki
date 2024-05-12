@@ -19,18 +19,32 @@ All Enchantments follow the same format
 * Power: (int32) Multiplies the chance that the effect will take hold.
 * Effect: On hit, the target must make a save or die.
 
-**Harming**: (Not Available Yet)
-* Code: "harming"
-* Name: "Harming"
-* Power: (int32) Multiplies the strength of the effect.
-* Effect: The target takes un-mitigatable damage.
+**Flaming**: (Not Available Yet)
+* Code: "flaming"
+* Name: "Flaming"
+* Power: (int32) Adds to the effect total.
+* Effect: Deals 1-6 Fire damage.
 * Overwrites: "Healing"
 
-**Healing**: (Not Available Yet)
+**Frost**: (Not Available Yet)
+* Code: "frost"
+* Name: "Frost"
+* Power: (int32) Adds to the effect total.
+* Effect: Deals 1-6 Cold damage.
+* Overwrites: "Healing"
+
+**Harming**:
+* Code: "harming"
+* Name: "Harming"
+* Power: (int32) Adds to the effect total.
+* Effect: Deals 1-6 Injury damage.
+* Overwrites: "Healing"
+
+**Healing**:
 * Code: "healing"
 * Name: "Healing"
-* Power: (int32) Multiplies the strength of the effect.
-* Effect: The target becomes will be healed by the damage value of the source.
+* Power: (int32) Adds to the effect total.
+* Effect: Heals 1-6 damage.
 * Overwrites: "Harming"
 
 **Igniting**:
