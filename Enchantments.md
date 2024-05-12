@@ -2,6 +2,7 @@ All Enchantments follow the same format
 * Code: In-game identifier for the enchantment
 * Name: Human Readable identifier. This shows in GUI.
 * Power: (int32) Value for the strength of the enchantment.
+* Overwrites: Enchantments overwritten during Enchanting. All Enchantments overwrite themselves by default.
 
 ***
 
@@ -23,12 +24,14 @@ All Enchantments follow the same format
 * Name: "Harming"
 * Power: (int32) Multiplies the strength of the effect.
 * Effect: The target takes un-mitigatable damage.
+* Overwrites: "Healing"
 
 **Healing**: (Not Available Yet)
 * Code: "healing"
 * Name: "Healing"
 * Power: (int32) Multiplies the strength of the effect.
 * Effect: The target becomes will be healed by the damage value of the source.
+* Overwrites: "Harming"
 
 **Igniting**:
 * Code: "igniting"
