@@ -65,6 +65,13 @@ All Enchantments follow the same format
 * Power: (int32) Multiplies the number of lightning strikes.
 * Effect: Calls forth a lightning strike at the target's location.
 
+**Shocking**:
+* Code: "shocking"
+* Name: "Shocking"
+* Power: (int32) Adds to the effect total.
+* Effect: Deals 1-6 Electric damage.
+* Overwrites: "Healing"
+
 **Pit**:
 * Code: "pit"
 * Name: "Pit"
