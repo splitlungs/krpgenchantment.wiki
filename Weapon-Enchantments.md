@@ -45,7 +45,7 @@ All Enchantments follow the same format
 * Name: "Healing"
 * Power: (int32) Adds to the effect total.
 * Effect: Heals 1-6 damage.
-* Overwrites: "Harming"
+* Overwrites: "Flaming", "Frost", "Harming", "Shocking"
 
 **Igniting**:
 * Code: "igniting"
