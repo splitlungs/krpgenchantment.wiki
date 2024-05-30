@@ -19,14 +19,14 @@ All Enchantments follow the same format
 * Power: (int32) Multiplies the chance that the effect will take hold.
 * Effect: On hit, the target must make a save or die.
 
-**Flaming**: (Not Available Yet)
+**Flaming**:
 * Code: "flaming"
 * Name: "Flaming"
 * Power: (int32) Adds to the effect total.
 * Effect: Deals 1-6 Fire damage.
 * Overwrites: "Healing"
 
-**Frost**: (Not Available Yet)
+**Frost**:
 * Code: "frost"
 * Name: "Frost"
 * Power: (int32) Adds to the effect total.
@@ -53,7 +53,7 @@ All Enchantments follow the same format
 * Power: (int32) Multiplies the chance that the effect will take hold.
 * Effect: The target ignites in flame, taking damage over time.
 
-**Knockback**: (Not Available Yet)
+**Knockback**:
 * Code: "knockback"
 * Name: "Knockback"
 * Power: (int32) Multiplies the strength of the effect.
