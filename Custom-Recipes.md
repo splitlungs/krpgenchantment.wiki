@@ -8,7 +8,8 @@ assets\modname\recipes\enchanting-table\
 Each recipe must include a Reagent and a Target Ingredient, and may contain any number of Enchantments to output.
 
 Ex:
-```{
+```
+{
   "name": "enchantment-flaming-1",
   "processingHours": 1,
   "ingredients": {
