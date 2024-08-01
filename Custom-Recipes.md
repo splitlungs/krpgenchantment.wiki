@@ -6,6 +6,7 @@ Simply add your recipe JSON file under the following directory:
 assets\modname\recipes\enchanting-table\
 
 Each recipe must include a Reagent and a Target Ingredient, and may contain any number of Enchantments to output.
+Generally, this follows the rules of a Grid Recipe, with a few modifications, as far as Ingredient options go.
 
 Ex:
 ```
