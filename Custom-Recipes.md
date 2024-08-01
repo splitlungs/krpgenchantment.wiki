@@ -28,4 +28,5 @@ Ex:
   "enchantments": {
     "flaming": 1
   }
-}`
+}
+```
