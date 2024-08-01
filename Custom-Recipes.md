@@ -36,5 +36,5 @@ Ex Recipe:
 Then, you must enable the new content mod in the KRPGEnchantment_Recipe_Config.json
 Ex:
 ```
-"CustomPatches": { "myContentMod": true, "myOtherMod": true }
+"CustomPatches": { "mymod": true, "myothermod": true }
 ```
