@@ -8,7 +8,7 @@ assets\modname\recipes\enchanting-table\
 Each recipe must include a Reagent and a Target Ingredient, and may contain any number of Enchantments to output.
 Generally, this follows the rules of a Grid Recipe, with a few modifications, as far as Ingredient options go.
 
-Ex:
+Ex Recipe:
 ```
 {
   "name": "enchantment-flaming-1",
@@ -31,4 +31,10 @@ Ex:
     "flaming": 1
   }
 }
+```
+
+Then, you must enable the new content mod in the KRPGEnchantment_Recipe_Config.json
+Ex:
+```
+"CustomPatches": { "myContentMod": true, "myOtherMod": true }
 ```
