@@ -1,14 +1,14 @@
 How to add new custom recipes?
 
-You can do this easily by creating your own [Content Mod](https://wiki.vintagestory.at/index.php/Modding:Content_Mods)
+You can do this easily by creating your own [Content Mod](https://wiki.vintagestory.at/index.php/Modding:Content_Mods) or by repackaging this mod on your server.
 
-Simply add your recipe JSON file under the following directory:
+Simply add your recipe JSON file under the following directory of the mod which will hold the files:
 assets\modname\recipes\enchanting-table\
 
 Each recipe must include a Reagent and a Target Ingredient, and may contain any number of Enchantments to output.
 Generally, this follows the rules of a Grid Recipe, with a few modifications, as far as Ingredient options go.
 
-Ex Recipe:
+Ex Recipe Files (MyCustomRecipe.json):
 ```
 {
   "name": "enchantment-flaming-1",
@@ -21,9 +21,7 @@ Ex Recipe:
     },
     "target": {
       "type": "item",
-      "code": "krpgwands:krpg-wand-*",
-      "name": "material",
-      "allowedVariants": [ "bismuthbronze", "blackbronze", "brass", "copper", "gold", "iron", "lead", "obsidian", "silver", "steel", "tinbronze", "wood" ],
+      "code": "mymodid:myitem-*",
       "quantity": 1
     }
   },
@@ -33,7 +31,9 @@ Ex Recipe:
 }
 ```
 
-Then, you must enable the new content mod in the KRPGEnchantment_Recipe_Config.json
+Zip up the mod and place it back in your server's Mods directory, now containing your new custom recipe files.
+
+Finally, you must enable the new content mod in the server's ModConfig file (KRPGEnchantment_Recipe_Config.json)
 Ex:
 ```
 "CustomPatches": { "mymod": true, "myothermod": true }
