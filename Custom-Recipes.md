@@ -31,6 +31,40 @@ Ex Recipe Files (MyCustomRecipe.json):
 }
 ```
 
+Next, you will need to add the EnchantmentBehavior to the item in the `assets/modname/patches/` directory. This will tell Vintage Story to add the KRPG Enchantment code to the item or entity. Details on how to do JSON patching can be found [here](https://wiki.vintagestory.at/index.php/Modding:JSON_Patching).
+Item Ex:
+```
+[
+  {
+    "op": "addmerge",
+    "file": "mymodid:itemtypes/myitem.json",
+    "path": "/behaviors",
+    "value": [
+      {
+        "name": "EnchantmentBehavior",
+        "properties": {
+          "enchantable": true
+        }
+      }
+    ],
+    "side": "server"
+  }
+]
+```
+Entity Ex:
+```
+[
+  {
+    "op": "add",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "EnchantmentEntityBehavior"
+    },
+    "file": "mymodid:entities/myentity.json"
+  }
+]
+```
+
 Note: You can also change the reagent recipes for your server here as well by going to the grid recipe directory of the mod: `assets/krpgenchantment/recipes/grid/reagent/`
 
 Zip up the mod and place it back in your server's Mods directory, now containing your new custom recipe files.
