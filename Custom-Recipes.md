@@ -4,7 +4,7 @@ You can do this easily by creating your own [Content Mod](https://wiki.vintagest
 
 Start by unzipping the krpgenchantment_x.x.x.zip file to a folder. The root should have the `modinfo.json` file in it. Make sure this is in the root of the zip file when you re-zip the mod.
 Ex:
-[image](https://github.com/user-attachments/assets/8adc961a-a32d-4331-9e09-8d78e36c0a25)
+![image](https://github.com/user-attachments/assets/8adc961a-a32d-4331-9e09-8d78e36c0a25)
 
 
 Simply add your recipe JSON file under the following directory of the mod which will hold the files:
