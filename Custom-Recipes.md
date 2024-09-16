@@ -32,6 +32,7 @@ Ex Recipe Files (MyCustomRecipe.json):
 ```
 
 Next, you will need to add the EnchantmentBehavior to the item in the `assets/modname/patches/` directory. This will tell Vintage Story to add the KRPG Enchantment code to the item or entity. Details on how to do JSON patching can be found [here](https://wiki.vintagestory.at/index.php/Modding:JSON_Patching).
+
 Item Ex:
 ```
 [
