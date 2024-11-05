@@ -1,3 +1,5 @@
+OUTDATED - Will be Updated to 0.5.0 Soon
+
 How to add new custom recipes or edit existing ones??
 
 You can do this easily by creating your own [Content Mod](https://wiki.vintagestory.at/index.php/Modding:Content_Mods) or by repackaging this mod on your server.
