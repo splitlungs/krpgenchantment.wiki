@@ -4,6 +4,8 @@ How to add new custom recipes or edit existing ones??
 
 You can do this easily by creating your own [Content Mod](https://wiki.vintagestory.at/index.php/Modding:Content_Mods) or by repackaging this mod on your server.
 
+***
+
 Start by unzipping the krpgenchantment_x.x.x.zip file to a folder. The root should have the `modinfo.json` file in it. Make sure this is in the root of the zip file when you re-zip the mod.
 
 ![image](https://github.com/user-attachments/assets/8adc961a-a32d-4331-9e09-8d78e36c0a25)
