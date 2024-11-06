@@ -13,6 +13,7 @@ assets\modname\recipes\enchanting-table\
 
 There are 2 types of recipes that can be used: Generic and Explicit.
 By default, all recipes since version 0.5.0 use Generic recipes.
+Generally, Enchanting Recipes follow the rules of a Grid Recipe, with a few modifications, as far as Ingredient options go.
 
 **Generic:** Reagents are verified against ValidReagents and PotentialTiers in KRPGEnchantment_Recipe_Config.json. This means that any custom reagents here must have a "potential" attribute to be a valid reagent. The "enchantment" values in these recipes denote the MAXIMUM possible tier that can be processed from the item.
 
@@ -40,10 +41,6 @@ By default, all recipes since version 0.5.0 use Generic recipes.
   }
 }
 ```
-
-
-Each recipe must include a Reagent and may include any number of target Ingredients, and may contain any number of Enchantments to output.
-Generally, this follows the rules of a Grid Recipe, with a few modifications, as far as Ingredient options go.
 
 **Ex Explicit Recipe Files (MyCustomRecipe-WithReagent.json):**
 ```
