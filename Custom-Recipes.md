@@ -1,4 +1,4 @@
-**OUTDATED - Will be Updated to 0.5.0 Soon**
+**UPDATED FOR 0.5.0**
 
 How to add new custom recipes or edit existing ones??
 
