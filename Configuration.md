@@ -1,6 +1,6 @@
 Configuration options work as described here
 
-**EnchantTimeOverride**: The number of in-game Hours required to enchant an item. This is derived from each Enchanting Recipe by default, or can be overridden here. -1 or less disables override.
+`**EnchantTimeOverride**`: The number of in-game Hours required to enchant an item. This is derived from each Enchanting Recipe by default, or can be overridden here. -1 or less disables override.
 
 **LatentEnchantResetDays**: The amount of in-game days before the item rolls new possible enchantments.
 
