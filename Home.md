@@ -1,9 +1,9 @@
 Welcome to the krpgenchantment wiki!
 
 Enchantments come in several forms:
-Armor Enchantments
-Tool Enchantments
-Weapon Enchantments
+Armor Enchantments,
+Tool Enchantments,
+Weapon Enchantments,
 Universal Enchantments
 
 In order to enchant an item, you will need an Enchanting Table, which can be crafted in your inventory.
