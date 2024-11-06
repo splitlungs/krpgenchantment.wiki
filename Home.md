@@ -7,7 +7,9 @@ Weapon Enchantments
 
 In order to enchant an item, you will need an Enchanting Table, which can be crafted in your inventory.
 Once you have placed you Enchanting Table, you will need a Reagent and an item to be enchanted.
-Reagents are also crafted in you inventory, and are often created from exotic materials. More powerful enchantments may require multiple, or more powerful reagents.
+
+Reagents can be configured in the mod's KRPGEnchantment_Recipe_Config.json file, but by default the mod uses default VS gemstones. The "potential" value of the gem is used to determine the maximum possible tier of enchantment. The potential values can also be set in the config file.
+
 If you wish to create or modify your own Enchantments or Reagents to use in your own servers, you need only create a compatible recipe.
 You can find more details about the included enchantments in this wiki.
 
