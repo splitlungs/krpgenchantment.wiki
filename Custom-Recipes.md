@@ -18,7 +18,7 @@ By default, all recipes since version 0.5.0 use Generic recipes.
 
 **Explicit:** Reagents are verified against the EnchantingRecipe by any ingredient labeled "reagent". These reagents do NOT require a "potential" attribute, and the enchantment value in the recipe is the exact tier that will be used during enchanting. 
 
-Ex Generic Recipe Files (MyCustomRecipe.json):
+**Ex Generic Recipe Files (MyCustomRecipe.json):**
 ```
 {
   "name": "enchantment-flaming",
@@ -45,7 +45,7 @@ Ex Generic Recipe Files (MyCustomRecipe.json):
 Each recipe must include a Reagent and may include any number of target Ingredients, and may contain any number of Enchantments to output.
 Generally, this follows the rules of a Grid Recipe, with a few modifications, as far as Ingredient options go.
 
-Ex Explicit Recipe Files (MyCustomRecipe-WithReagent.json):
+**Ex Explicit Recipe Files (MyCustomRecipe-WithReagent.json):**
 ```
 {
   "name": "enchantment-flaming",
