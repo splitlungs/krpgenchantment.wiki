@@ -10,7 +10,7 @@ Configuration options work as described here
 
 `ReagentPotentialTiers`: When a ValidReagent is found, using a Generic EnchantingRecipe, the ValidReagent's "potential" value defines the maximum enchantment tier that MAY be written to an item. There is a chance that you will get an enchantment tier less than the maximum defined here. This value is overriden by an Explicit EnchantingRecipe.
 
-`CustomPatches`: KRPG Enchantment will search for recipes under the domain of any value listed here, and attempt to load them. By default, some are already provided, but you can create your own as described in the Custom Patches section of this wiki.
+`CustomPatches`: KRPG Enchantment will search for recipes under the domain of any value listed here, and attempt to load them. By default, some are already provided, but you can create your own as described in the [Custom Patches](https://github.com/splitlungs/krpgenchantment/wiki/Custom-Patches) section of this wiki.
 
 `Version`: Defines the current version of the configuration file. This is used by the system to migrate settings. It is not recommended to change the value here, as it may cause issues. If you need to reset your config file, it's probably better to delete it and let the system generate a new one.
 
