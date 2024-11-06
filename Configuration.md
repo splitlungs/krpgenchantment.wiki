@@ -15,12 +15,6 @@ Configuration options work as described here
     "medium": 3,
     "high": 5
   },
-  "EnableAncientArmory": false,
-  "EnableKRPGWands": false,
-  "EnablePaxel": false,
-  "EnableRustboundMagic": false,
-  "EnableSpearExpantion": false,
-  "EnableSwordz": false,
   "CustomPatches": {
     "AncientArmory": false,
     "KRPGWands": false,
