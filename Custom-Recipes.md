@@ -111,7 +111,7 @@ Entity Ex:
 ]
 ```
 
-Note: You can also change the reagent recipes for your server here as well by going to the grid recipe directory of the mod: `assets/krpgenchantment/recipes/grid/reagent/`
+***
 
 Zip up the mod and place it back in your server's Mods directory, now containing your new custom recipe files.
 
