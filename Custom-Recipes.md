@@ -18,7 +18,7 @@ Generally, this follows the rules of a Grid Recipe, with a few modifications, as
 Ex Recipe Files (MyCustomRecipe.json):
 ```
 {
-  "name": "enchantment-flaming-1",
+  "name": "enchantment-flaming",
   "processingHours": 1,
   "ingredients": {
     "reagent": {
@@ -33,7 +33,7 @@ Ex Recipe Files (MyCustomRecipe.json):
     }
   },
   "enchantments": {
-    "flaming": 1
+    "flaming": 5
   }
 }
 ```
