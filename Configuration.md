@@ -12,6 +12,8 @@ Configuration options work as described here
 
 `CustomPatches`: KRPG Enchantment will search for recipes under the domain of any value listed here, and attempt to load them. By default, some are already provided, but you can create your own as described in the Custom Patches section of this wiki.
 
+`Version`: Defines the current version of the configuration file. This is used by the system to migrate settings. It is not recommended to change the value here, as it may cause issues. If you need to reset your config file, it's probably better to delete it and let the system generate a new one.
+
 Example Config (KRPGEnchantment_Recipe_Config.json)
 ```
 {
