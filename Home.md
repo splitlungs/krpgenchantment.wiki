@@ -4,6 +4,7 @@ Enchantments come in several forms:
 Armor Enchantments
 Tool Enchantments
 Weapon Enchantments
+Universal Enchantments
 
 In order to enchant an item, you will need an Enchanting Table, which can be crafted in your inventory.
 Once you have placed you Enchanting Table, you will need a Reagent and an item to be enchanted.
