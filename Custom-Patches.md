@@ -11,7 +11,7 @@ Start by unzipping the krpgenchantment_x.x.x.zip file to a folder. The root shou
 ![image](https://github.com/user-attachments/assets/8adc961a-a32d-4331-9e09-8d78e36c0a25)
 
 Simply add your recipe JSON file under the following directory of the mod which will hold the files:
-assets\modname\recipes\enchanting-table\
+`assets\modname\recipes\enchanting-table\`
 
 There are 2 types of recipes that can be used: Generic and Explicit.
 By default, all recipes since version 0.5.0 use Generic recipes.
