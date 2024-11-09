@@ -120,7 +120,7 @@ If you created a unique enchantment name, you will need to supply a translation 
 
 **Example:**
 Jill decides to make a custom enchantment file, where she has named it `"name": "enchantment-god"`
-She will need to supply a name for that enchantment in her mod's `assets/mymod/lang/` directory.
+She will need to supply a name for that enchantment in her mod's language files in the `assets/mymod/lang/` directory.
 ```
 {
     "enchantment-god": "God Enchant"
