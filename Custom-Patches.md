@@ -115,6 +115,22 @@ Entity Ex:
 
 ***
 
+Optional: Add a Lang file entry.
+If you created a unique enchantment name, you will need to supply a translation for the GUI to determine which enchanting recipe is being displayed.
+
+**Example:**
+Jill decides to make a custom enchantment file, where she has named it `"name": "enchantment-god"`
+She will need to supply a name for that enchantment in her mod's `assets/mymod/lang/` directory.
+```
+{
+    "enchantment-god": "God Enchant"
+}
+```
+
+
+***
+
+
 Zip up the mod and place it back in your server's Mods directory, now containing your new custom recipe files.
 
 Finally, you must enable the new content mod in the server's ModConfig file (KRPGEnchantment_Recipe_Config.json)
