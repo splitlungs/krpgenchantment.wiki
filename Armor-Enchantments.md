@@ -14,7 +14,7 @@ All Enchantments follow the same format
 * Effect: Adds 10% Flat Blunt/Piercing/Slashing Damage Resistance. Stacks.
 
 **Resist Electricity**: 
-* Code: "resistelectric"
+* Code: "resistelectricity"
 * Name: "Resist Electricity"
 * Power: (int32) Multiplies the strength of the effect.
 * Effect: Adds 10% Flat Electric Damage Resistance. Stacks.
