@@ -62,8 +62,8 @@ All Enchantments follow the same format
 **Call Lightning**:
 * Code: "lightning"
 * Name: "Call Lightning"
-* Power: (int32) Multiplies the number of lightning strikes.
-* Effect: Calls forth a lightning strike at the target's location.
+* Power: (int32) Multiplies the number of possible lightning strikes. Minimum 1 or (Power/2) rounded down, whichever is higher. Maximum = Power.
+* Effect: Calls forth a lightning strike within a 4m radius of the target's location.
 
 **Shocking**:
 * Code: "shocking"
