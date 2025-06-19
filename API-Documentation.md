@@ -5,5 +5,40 @@ The API is broken down into 3 parts: Client, Core, and Server. You can find thei
 Accessing the API is available to all of your mods once it's a code dependency as `ICoreAPI.EnchantAccessor()`. Whichever version of ICoreAPI you access will automatically give you the proper interface for EnchantmentAccessor (Client, Core, Server).
 
 # Setup
-1. Setup 
+Note: This guide assumed you have at least some code experience. 
+
+1. Setup your mod project as per the VS Modding Wiki.
+https://wiki.vintagestory.at/Special:MyLanguage/Modding:Setting_up_your_Development_Environment
+2. Download and extract KRPG Enchantment to your computer, then add "krpgenchantment.dll" as a Project Reference to your .csproj file:
+```
+    <Reference Include="krpgenchantment">
+      <HintPath>..\..\..\Examples\krpgenchantment_1.0.0\krpgenchantment.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+```
+Or you can add via GUI (example in MS Visual Studio)
+
+3. Add your reference in a script, and use like any other VS API function.
+Example:
+```
+using Vintagestory.API.Common;
+using KRPGLib.Enchantment.API;
+using Vintagestory.GameContent;
+
+namespace enchantaddon
+{
+    public class enchantaddonModSystem : ModSystem
+    {
+        public IEnchantmentAccessor EnchantAccessor { get; private set; }
+
+        public override void Start(ICoreAPI api)
+        {
+            base.Start(api);
+
+            EnchantAccessor = api.EnchantAccessor();
+        }
+    }
+}
+```
+
 
