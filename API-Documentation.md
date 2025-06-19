@@ -2,7 +2,7 @@ KRPG Enchantment features an API available through the Vintagestory CoreAPI inte
 
 # Reference
 The API is broken down into 3 parts: Client, Core, and Server. You can find their source code [here](https://github.com/splitlungs/krpgenchantment/tree/master/krpgenchantment/src/API).
-Accessing the API is available to all of your mods once it's a code dependency as `ICoreAPI.EnchantAccessor()`
+Accessing the API is available to all of your mods once it's a code dependency as `ICoreAPI.EnchantAccessor()`. Whichever version of ICoreAPI you access will automatically give you the proper interface for EnchantmentAccessor (Client, Core, Server).
 
 # Setup
 1. Setup 
