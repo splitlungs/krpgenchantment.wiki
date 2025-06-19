@@ -18,9 +18,11 @@ https://wiki.vintagestory.at/Special:MyLanguage/Modding:Setting_up_your_Developm
 ```
 NOTE: Ensure that CopyLocal is set to "False" or "No"
 
-Or you can add via GUI (example in MS Visual Studio)
+Or you can add via GUI (example in MS Visual Studio):
 
 ![image](https://github.com/user-attachments/assets/1447bbae-94c9-4c04-bdf1-0296964f323a)
+
+![image](https://github.com/user-attachments/assets/1ffd1992-1ceb-4f6c-88af-5a2083cb4adc)
 
 ![image](https://github.com/user-attachments/assets/b6353f6c-8df1-4364-9575-ab1833d37ada)
 
