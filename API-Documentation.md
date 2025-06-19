@@ -17,6 +17,9 @@ https://wiki.vintagestory.at/Special:MyLanguage/Modding:Setting_up_your_Developm
     </Reference>
 ```
 Or you can add via GUI (example in MS Visual Studio)
+![image](https://github.com/user-attachments/assets/b6353f6c-8df1-4364-9575-ab1833d37ada)
+
+
 
 3. Add your reference in a script, and use like any other VS API function.
 Example:
