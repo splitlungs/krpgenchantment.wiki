@@ -1,15 +1,15 @@
 KRPG Enchantment features an API available through the Vintagestory CoreAPI interface. This is intended to serve as a platform for other modders to add or modify their own Enchantments. This page will serve as a command reference and setup guide for those who wish to use the KRPG Enchantment API. Coding experience is required to use this.
 
-## Reference
+# Reference
 The API is broken down into 3 parts: Client, Core, and Server. You can find their source code [here](https://github.com/splitlungs/krpgenchantment/tree/master/krpgenchantment/src/API).
 Accessing the API is available to all of your mods once it's a code dependency as `ICoreAPI.EnchantAccessor()`. Whichever version of ICoreAPI you access will automatically give you the proper interface for EnchantmentAccessor (Client, Core, Server).
 
-## Setup
+# Setup
 Note: This guide assumed you have at least some code experience. 
 
-# 1. Setup your mod project as per the VS Modding Wiki.
+## 1. Setup your mod project as per the VS Modding Wiki.
 https://wiki.vintagestory.at/Special:MyLanguage/Modding:Setting_up_your_Development_Environment
-# 2. Download and extract KRPG Enchantment to your computer, then add "krpgenchantment.dll" as a Project Reference to your .csproj file:
+## 2. Download and extract KRPG Enchantment to your computer, then add "krpgenchantment.dll" as a Project Reference to your .csproj file:
 ```
     <Reference Include="krpgenchantment">
       <HintPath>..\..\..\Examples\krpgenchantment_1.0.0\krpgenchantment.dll</HintPath>
@@ -28,7 +28,7 @@ Or you can add via GUI (example in MS Visual Studio):
 
 
 
-# 3. Add your reference in a script, and use like any other VS API function.
+## 3. Add your reference in a script, and use like any other VS API function.
 Example:
 ```
 using Vintagestory.API.Common;
