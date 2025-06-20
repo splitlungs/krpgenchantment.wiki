@@ -108,11 +108,42 @@ namespace enchantaddon
         }
         public override void OnAttack(EnchantmentSource enchant, ref EnchantModifiers parameters)
         {
-            ICoreServerAPI sApi = Api as ICoreServerAPI;
-            
             Api.Logger.Event("[EnchantAddon] {0} is being affected by an enchantment with OnAttack trigger.", enchant.TargetEntity.GetName());
         }
     }
 }
 ```
 There are many core components of the Enchantment script, and failure to configure them properly may cause problems. You should familiarize yourself with the Enchantment and IEnchantment classes, as well as look at other example Enchantments in the source code [here](https://github.com/splitlungs/krpgenchantment/tree/master/krpgenchantment/src/Enchantments).
+
+## 5. Configure Enchant
+Be sure to configure your script in its constructor, as these values are used to generate the config file at startup, as well as default values when instantiating the enchantment.
+```
+// Setup the default config
+Enabled = true; // Enables or disables the Enchantment from being loaded to the server.
+Code = "enchantaddon-test"; // The string used to reference this Enchantment in code, as well as in the Enchantment Registry.
+Category = "Universal"; // Categories are used to group enchantments together for the sake of limitations or processing. The main config file defines these categories and how many can exist on a single item.
+LoreCode = "enchantment-enchantaddon-test"; // This is used for the Enchanter's Manual system and language file for identification.
+LoreChapterID = -1; // Make sure not to overwrite an existing LoreChapterID. This determines which ID in the enchantment lore is used for reading the Enchantment in the Enchanting Table.
+MaxTier = 5; // The maximum tier that can be enchanted to an item.
+// Determines which "ToolType" can be enchanted to. We should limit which types are allowed and not use all of these.
+ValidToolTypes = new List<string>() {
+    "Container",
+    "Accessory",
+    "ArmorHead", "ArmorBody", "ArmorLegs",
+    "Shield",
+    "Chisel", "Hammer", "Hoe", "Meter", "Pickaxe", "Probe", "Saw", "Scythe", "Shears", "Shovel", "Sickle", "Wrench",
+    "Knife", "Axe",
+    "Club", "Sword",
+    "Spear",
+    "Bow", "Sling",
+    "Drill",
+    "Halberd", "Mace", "Pike", "Polearm", "Poleaxe", "Staff", "Warhammer",
+    "Javelin",
+    "Crossbow", "Firearm",
+    "Wand" }; 
+// Modifiers is the real work horse here. It is similar to VS's TreeAttribute system. You can define any number of values here, and the config generator will automatically add them. If you want to reference these later, you MUST use the get methods in the Modifiers class.
+Modifiers = new EnchantModifiers() 
+{
+    {"PowerMultiplier", 1.0f }
+};
+```
