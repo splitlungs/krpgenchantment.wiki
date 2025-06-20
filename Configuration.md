@@ -8,7 +8,7 @@ Configuration options work as described here
 
 `MaxLatentEnchants`: Maximum number of possible enchantments that can be chosen from in enchanting table.
 
-`MaxEnchantsByCategory`: 
+`MaxEnchantsByCategory`: Defines the maximum amount of an enchantment in the specific category on a single item. -1 disables any limits.
 
 `LegacyReagentPotential`: Disables the new Reagent Power system, in favor of the pre-1.0.0 'Potential' values when determining the max level enchantment a reagent can be used for.
 
