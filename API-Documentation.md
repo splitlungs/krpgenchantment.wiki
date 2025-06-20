@@ -207,3 +207,9 @@ namespace enchantaddon
     }
 }
 ```
+
+## 7. Add Language
+Be sure to config your language file.
+
+## 8. Add Lore
+Be sure to add your lore config.
