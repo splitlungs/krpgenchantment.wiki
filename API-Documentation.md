@@ -151,13 +151,13 @@ Modifiers = new EnchantModifiers()
 ```
 You should also decide what kind of Trigger will be used to call the code in your Enchantment.
 
-**By default, there are a few pre-configured trigger types. "OnAttack", "OnHit", and "OnTick".**
+By default, there are a few pre-configured trigger types. "OnAttack", "OnHit", and "OnTick".
 
-**However, you can setup any type of trigger you want, and call it through the generic `OnTrigger` invoker through the API:**
+However, you can setup any type of trigger you want, and call it through the generic `OnTrigger` invoker through the API:
 
 `ICoreServerAPI.EnchantAccessor().TryEnchantments()`
 
-**Another way to do this is to use `ICoreServerAPI.EnchantAccessor().GetEnchant().OnTrigger()`**
+Another way to do this is to use `ICoreServerAPI.EnchantAccessor().GetEnchant().OnTrigger()`
 
 
 ## 6. Add a Loader
@@ -204,7 +204,14 @@ namespace enchantaddon
 ```
 
 ## 7. Add Language
-Be sure to config your language file.
+Be sure to config your language file. You should define your "Code" and Lore details.
+Ex:
+```json
+{
+  "enchantment-enchantaddon-testenchant": "Test Enchant",
+  "lore-enchantment-enchantaddon-testenchant": "99. Test Enchant",
+}
+```
 
 ## 8. Add Lore
 Be sure to add your lore config.
