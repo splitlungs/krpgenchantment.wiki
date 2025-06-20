@@ -85,7 +85,7 @@ namespace enchantaddon
             Code = "enchantaddon-testenchant";
             Category = "Universal";
             LoreCode = "enchantment-enchantaddon-test";
-            LoreChapterID = -1;
+            LoreChapterID = 99;
             MaxTier = 5;
             // We should limit which types are allowed and not use all of these
             ValidToolTypes = new List<string>() {
@@ -125,7 +125,7 @@ Enabled = true; // Enables or disables the Enchantment from being loaded to the 
 Code = "enchantaddon-testenchant"; // The string used to reference this Enchantment in code, as well as in the Enchantment Registry.
 Category = "Universal"; // Categories are used to group enchantments together for the sake of limitations or processing. The main config file defines these categories and how many can exist on a single item.
 LoreCode = "enchantment-enchantaddon-test"; // This is used for the Enchanter's Manual system and language file for identification.
-LoreChapterID = -1; // Make sure not to overwrite an existing LoreChapterID. This determines which ID in the enchantment lore is used for reading the Enchantment in the Enchanting Table.
+LoreChapterID = -1; // Make sure not to overwrite an existing LoreChapterID. This determines which ID in the enchantment lore is used for reading the Enchantment in the Enchanting Table. Setting to < 0 disables the Lore lookup for this enchantment
 MaxTier = 5; // The maximum tier that can be enchanted to an item.
 // Determines which "ToolType" can be enchanted to. We should limit which types are allowed and not use all of these.
 ValidToolTypes = new List<string>() {
@@ -214,4 +214,14 @@ Ex:
 ```
 
 ## 8. Add Lore
-Be sure to add your lore config.
+Be sure to add your lore config in the `assets/game/config/lore/enchantment.json` file.
+```json
+{
+	"code": "enchantment",
+	"title": "krpgenchantment:lore-enchantment-title",
+	"category": "enchantment",
+	"pieces": [
+		"krpgenchantment:lore-enchantment-enchantaddon-testenchant",
+	]
+}
+```
