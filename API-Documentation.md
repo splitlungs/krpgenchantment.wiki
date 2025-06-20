@@ -10,7 +10,7 @@ Note: This guide assumed you have at least some code experience.
 ## 1. Setup your mod project as per the VS Modding Wiki.
 https://wiki.vintagestory.at/Special:MyLanguage/Modding:Setting_up_your_Development_Environment
 ## 2. Download and extract KRPG Enchantment to your computer, then add "krpgenchantment.dll" as a Project Reference to your .csproj file:
-```
+```xml
     <Reference Include="krpgenchantment">
       <HintPath>..\..\..\Examples\krpgenchantment_1.0.0\krpgenchantment.dll</HintPath>
       <Private>False</Private>
