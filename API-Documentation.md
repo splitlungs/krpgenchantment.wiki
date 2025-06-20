@@ -149,6 +149,9 @@ Modifiers = new EnchantModifiers()
     {"PowerMultiplier", 1.0f }
 };
 ```
+You should also decide what kind of Trigger will be used to call the code in your Enchantment.
+**By default, there are a few pre-configured trigger types. "OnAttack", "OnHit", and "OnTick". However, you can setup any type of trigger you want, and call it through the generic `OnTrigger` invoker through the API: `ICoreServerAPI.EnchantAccessor().TryEnchantments()`**
+
 
 ## 6. Add a Loader
 Add a class for loading your new Enchantment into the KRPG Enchantment system.
