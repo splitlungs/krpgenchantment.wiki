@@ -148,7 +148,7 @@ Modifiers = new EnchantModifiers()
 };
 ```
 
-## 6. Add Enchantment Loader
+## 6. Add a Loader
 Add a class for loading your new Enchantment into the KRPG Enchantment system.
 ```cs
 ﻿using Newtonsoft.Json;
