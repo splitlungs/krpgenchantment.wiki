@@ -6,6 +6,8 @@ Accessing the API is available to all of your mods once it's a code dependency a
 This mod aims to use the server-authoritative model, so anything that changes an item will likely be in the ServerAccessor. This includes things like `RegisterEnchantmentClass` or `EnchantItem`.
 
 Each Enchantment class also has its own API, which can be accessed via `ICoreServerAPI.EnchantAccessor().GetEnchantment()`. You can find its source code [here](https://github.com/splitlungs/krpgenchantment/blob/master/krpgenchantment/src/Enchantments/IEnchantment.cs).
+It is automatically inherited into every Enchantment class, so you don't need to manually inherit IEnchantment into your own Enchantment classes.
+This is the default and recommended way of accessing any registered enchantment.
 
 # Tutorial
 Note: This guide assumes you have at least some code experience. Failure to configure your mod correctly could corrupt existing items or cause issues with KRPGEnchantment or crash your world. However, you are given a lot of freedom to use the Enchantment system for almost any purpose you could think of. You can always reach out to me on the Issues tab for advice or assistance with any of your projects.
