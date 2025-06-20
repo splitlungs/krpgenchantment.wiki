@@ -80,7 +80,7 @@ namespace enchantaddon
         {
             // Setup the default config
             Enabled = true;
-            Code = "enchantaddon-test";
+            Code = "enchantaddon-testenchant";
             Category = "Universal";
             LoreCode = "enchantment-enchantaddon-test";
             LoreChapterID = -1;
@@ -120,7 +120,7 @@ Be sure to configure your script in its constructor, as these values are used to
 ```cs
 // Setup the default config
 Enabled = true; // Enables or disables the Enchantment from being loaded to the server.
-Code = "enchantaddon-test"; // The string used to reference this Enchantment in code, as well as in the Enchantment Registry.
+Code = "enchantaddon-testenchant"; // The string used to reference this Enchantment in code, as well as in the Enchantment Registry.
 Category = "Universal"; // Categories are used to group enchantments together for the sake of limitations or processing. The main config file defines these categories and how many can exist on a single item.
 LoreCode = "enchantment-enchantaddon-test"; // This is used for the Enchanter's Manual system and language file for identification.
 LoreChapterID = -1; // Make sure not to overwrite an existing LoreChapterID. This determines which ID in the enchantment lore is used for reading the Enchantment in the Enchanting Table.
@@ -146,4 +146,58 @@ Modifiers = new EnchantModifiers()
 {
     {"PowerMultiplier", 1.0f }
 };
+```
+
+## 6. Add Enchantment Loader
+Add a class for loading your new Enchantment into the KRPG Enchantment system.
+```cs
+﻿using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
+using System;
+using System.IO;
+using System.Collections.Generic;
+using System.Reflection;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Vintagestory.API.Client;
+using Vintagestory.API.Common;
+using Vintagestory.API.Config;
+using Vintagestory.API.Server;
+using Vintagestory.API.Util;
+using Vintagestory.GameContent;
+using KRPGLib.Enchantment.API;
+
+namespace enchantaddon
+{
+    /// <summary>
+    /// Loads enchantments into KRPG Enchantment.
+    /// </summary>
+    public class EnchantmentsLoader : ModSystem
+    {
+        public override double ExecuteOrder()
+        {
+            // It's important to load after EnchantmentAccessor, but before EnchantmentRecipes loads. 0.1 - 0.9 is valid.
+            return 0.1;
+        }
+        public override bool ShouldLoad(EnumAppSide side)
+        {
+            // The server should be authoritative
+            return side == EnumAppSide.Server;
+        }
+        public override void AssetsLoaded(ICoreAPI api)
+        {
+            // We should only load on the Server
+            if (!(api is ICoreServerAPI sapi)) return;
+
+            // Make sure each value is unique when registering your enchantment class, so as to prevent conflicts when adding your own Enchantments.
+            // Prefix it with something like "mymod-myenchant" as the className.
+            // Enable Debug in the KRPGEnchantment_Config.json to get more info in the Debug log.
+            int count = 0;
+            if (sapi.EnchantAccessor().RegisterEnchantmentClass("enchantaddon-testenchant", "Universal/enchantaddon-testenchant.json", typeof(TestEnchantment)) == true) count++;
+            // You should modify the notification to your mod
+            sapi.Logger.Notification("[EnchantAddon] Registered {0} Enchantment classes to the EnchantmentRegistry.", count);
+        }
+    }
+}
 ```
