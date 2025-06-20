@@ -67,10 +67,6 @@ Example:
 ```cs
 using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using KRPGLib.Enchantment.API;
 using KRPGLib.Enchantment;
 using Vintagestory.API.Common;
 using Vintagestory.API.Server;
