@@ -16,29 +16,34 @@ Configuration options work as described here
 
 
 Example Config (KRPGEnchantment_Recipe_Config.json)
-```
+```json
 {
-  "EnchantTimeOverride": -1.0,
+  "MaxEnchantsPerItem": 4,
+  "EnchantTimeHours": 1.0,
   "LatentEnchantResetDays": 7.0,
   "MaxLatentEnchants": 3,
+  "MaxEnchantsByCategory": {
+    "ControlArea": -1,
+    "ControlTarget": -1,
+    "DamageArea": -1,
+    "DamageTarget": -1,
+    "DamageTick": -1,
+	"HealArea": -1,
+    "HealTarget": -1,
+    "HealTick": -1,
+    "ResistDamage": -1,
+    "Universal": -1
+  },
+  "LegacyReagentPotential": false,
+  "ChargeReagentHours": 1.0,
+  "MaxReagentCharge": 5,
+  "ChargePerGear": 1.0,
   "ValidReagents": {
-    "game:gem-emerald-rough": 8,
-    "game:gem-diamond-rough": 4,
-    "game:olivine_peridot-rough": 8
+    "game:gem-emerald-rough": 1,
+    "game:gem-diamond-rough": 1,
+    "game:gem-olivine_peridot-rough": 1
   },
-  "ReagentPotentialTiers": {
-    "low": 2,
-    "medium": 3,
-    "high": 5
-  },
-  "CustomPatches": {
-    "AncientArmory": false,
-    "KRPGWands": false,
-    "Paxel": false,
-    "RustbowndMagic": false,
-    "SpearExpantion": false,
-    "Swordz": false
-  },
-  "Version": 0.4
+  "Debug": true,
+  "Version": 1.0
 }
 ```
