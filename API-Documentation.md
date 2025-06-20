@@ -12,7 +12,7 @@ https://wiki.vintagestory.at/Special:MyLanguage/Modding:Setting_up_your_Developm
 ## 2. Download and extract KRPG Enchantment to your computer, then add "krpgenchantment.dll" as a Project Reference to your .csproj file:
 ```xml
     <Reference Include="krpgenchantment">
-      <HintPath>..\..\..\Examples\krpgenchantment_1.0.0\krpgenchantment.dll</HintPath>
+      <HintPath>path\to\unpacked\mods\krpgenchantment_1.0.0\krpgenchantment.dll</HintPath>
       <Private>False</Private>
     </Reference>
 ```
