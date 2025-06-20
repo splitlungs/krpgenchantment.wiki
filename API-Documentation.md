@@ -157,20 +157,9 @@ Modifiers = new EnchantModifiers()
 ## 6. Add a Loader
 Add a class for loading your new Enchantment into the KRPG Enchantment system.
 ```cs
-﻿using Newtonsoft.Json;
-using Newtonsoft.Json.Linq;
 using System;
-using System.IO;
-using System.Collections.Generic;
-using System.Reflection;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Vintagestory.API.Client;
 using Vintagestory.API.Common;
-using Vintagestory.API.Config;
 using Vintagestory.API.Server;
-using Vintagestory.API.Util;
 using Vintagestory.GameContent;
 using KRPGLib.Enchantment.API;
 
