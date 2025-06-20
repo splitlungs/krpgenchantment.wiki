@@ -117,7 +117,7 @@ There are many core components of the Enchantment script, and failure to configu
 
 ## 5. Configure Enchant
 Be sure to configure your script in its constructor, as these values are used to generate the config file at startup, as well as default values when instantiating the enchantment.
-```json
+```cs
 // Setup the default config
 Enabled = true; // Enables or disables the Enchantment from being loaded to the server.
 Code = "enchantaddon-test"; // The string used to reference this Enchantment in code, as well as in the Enchantment Registry.
