@@ -52,3 +52,60 @@ namespace enchantaddon
 ```
 
 4. Add an Enchantment
+```cs
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using KRPGLib.Enchantment.API;
+using KRPGLib.Enchantment;
+using Vintagestory.API.Common;
+using Vintagestory.API.Server;
+using Vintagestory.GameContent;
+
+namespace enchantaddon
+{
+    public class TestEnchant : Enchantment
+    {
+        float PowerMultiplier { get { return Modifiers.GetInt("PowerMultiplier"); } }
+
+        public TestEnchant(ICoreAPI api) : base(api)
+        {
+            // Setup the default config
+            Enabled = true;
+            Code = "enchantaddon-test";
+            Category = "Universal";
+            LoreCode = "enchantment-enchantaddon-test";
+            LoreChapterID = -1;
+            MaxTier = 5;
+            // We should limit which types are allowed and not use all of these
+            ValidToolTypes = new List<string>() {
+                "Container",
+                "Accessory",
+                "ArmorHead", "ArmorBody", "ArmorLegs",
+                "Shield",
+                "Chisel", "Hammer", "Hoe", "Meter", "Pickaxe", "Probe", "Saw", "Scythe", "Shears", "Shovel", "Sickle", "Wrench",
+                "Knife", "Axe",
+                "Club", "Sword",
+                "Spear",
+                "Bow", "Sling",
+                "Drill",
+                "Halberd", "Mace", "Pike", "Polearm", "Poleaxe", "Staff", "Warhammer",
+                "Javelin",
+                "Crossbow", "Firearm",
+                "Wand" };
+            Modifiers = new EnchantModifiers()
+            {
+                {"PowerMultiplier", 1.0f }
+            };
+        }
+        public override void OnAttack(EnchantmentSource enchant, ref EnchantModifiers parameters)
+        {
+            ICoreServerAPI sApi = Api as ICoreServerAPI;
+            
+            Api.Logger.Event("[EnchantAddon] {0} is being affected by an enchantment with OnAttack trigger.", enchant.TargetEntity.GetName());
+        }
+    }
+}
+```
