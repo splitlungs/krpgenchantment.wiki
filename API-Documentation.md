@@ -214,15 +214,16 @@ Ex:
 ```
 
 ## 8. Add Lore Patch (WIP)
-Create a new JSON file in `assets/enchantaddon/patches/game-config-lore.json`
-Be sure to add your lore config in the `assets/game/config/lore/enchantment.json` file.
+Create a new JSON file in `assets/enchantaddon/patches/game-config-lore.json` and config the lore chapter addition.
 ```json
-{
-	"code": "enchantment",
-	"title": "krpgenchantment:lore-enchantment-title",
-	"category": "enchantment",
-	"pieces": [
-		"krpgenchantment:lore-enchantment-enchantaddon-testenchant",
-	]
-}
+[
+  {
+    "op": "add",
+    "path": "/pieces/-",
+    "value": {
+      "code": "enchantaddon:lore-enchantment-enchantaddon-testenchant"
+    },
+    "file": "game:config/lore/enchantment.json"
+  }
+]
 ```
