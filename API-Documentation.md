@@ -5,7 +5,7 @@ The API is broken down into 3 parts: Client, Core, and Server. You can find thei
 Accessing the API is available to all of your mods once it's a code dependency as `ICoreAPI.EnchantAccessor()`. Whichever version of ICoreAPI you access will automatically give you the proper interface for EnchantmentAccessor (Client, Core, Server).
 
 # Tutorial
-Note: This guide assumed you have at least some code experience. 
+Note: This guide assumes you have at least some code experience. Failure to configure your mod correctly could corrupt existing items or cause issues with KRPGEnchantment or crash your world. However, you are given a lot of freedom to use the Enchantment system for almost any purpose you could think of. You can always reach out to me on the Issues tab for advice or assistance with any of your projects.
 
 ## 1. Setup your mod project 
 Follow directions as per the VS Modding Wiki for setting up your development environment
