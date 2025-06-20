@@ -1,3 +1,5 @@
+# OBSOLETE
+
 **UPDATED FOR 0.5.0**
 
 How to add new custom recipes or edit existing ones??
