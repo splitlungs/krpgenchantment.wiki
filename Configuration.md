@@ -1,6 +1,6 @@
 Configuration options work as described here
 
-`MaxEnchantsPerItem`:
+`MaxEnchantsPerItem`: Sets the maximum tier a reagent can imbue into an item when enchanting.
 
 `EnchantTimeHours`: The number of in-game Hours required to enchant an item. This is derived from each Enchanting Recipe by default, or can be overridden here. -1 or less disables override.
 
@@ -8,19 +8,19 @@ Configuration options work as described here
 
 `MaxLatentEnchants`: Maximum number of possible enchantments that can be chosen from in enchanting table.
 
-`MaxEnchantsByCategory`:
+`MaxEnchantsByCategory`: 
 
-`LegacyReagentPotential`:
+`LegacyReagentPotential`: Disables the new Reagent Power system, in favor of the pre-1.0.0 'Potential' values when determining the max level enchantment a reagent can be used for.
 
-`ChargeReagentHours`:
+`ChargeReagentHours`: Sets the amount of time to perform a reagent charge in hours.
 
-`MaxReagentCharge`:
+`MaxReagentCharge`: Sets the maximum charge that a reagent can be charged to.
 
-`ChargePerGear`:
+`ChargePerGear`: Sets the amount of charge a single gear will provide to a reagent in the charging table.
 
 `ValidReagents`: The list of default Reagent items that will work with a Generic EnchantingRecipe. Overriden by an explicit "reagent" ingredient in an Explicit EnchantingRecipe. Can be set as { "domain:code": qty } where "qty" is the amount of the item required to validate the recipe.
 
-`Debug`:
+`Debug`: Enables debug log in the server-main and client-main log files. Don't enable this unless if you want a lot of spam in your logs.
 
 `Version`: Defines the current version of the configuration file. This is used by the system to migrate settings. It is not recommended to change the value here, as it may cause issues. If you need to reset your config file, it's probably better to delete it and let the system generate a new one.
 
