@@ -203,7 +203,7 @@ namespace enchantaddon
 }
 ```
 
-## 7. Add Language
+## 7. Add Language (WIP)
 Be sure to config your language file. You should define your "Code" and Lore details.
 Ex:
 ```json
@@ -213,7 +213,8 @@ Ex:
 }
 ```
 
-## 8. Add Lore
+## 8. Add Lore Patch (WIP)
+Create a new JSON file in `assets/enchantaddon/patches/game-config-lore.json`
 Be sure to add your lore config in the `assets/game/config/lore/enchantment.json` file.
 ```json
 {
