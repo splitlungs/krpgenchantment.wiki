@@ -194,7 +194,7 @@ namespace enchantaddon
             // Prefix it with something like "mymod-myenchant" as the className.
             // Enable Debug in the KRPGEnchantment_Config.json to get more info in the Debug log.
             int count = 0;
-            if (sapi.EnchantAccessor().RegisterEnchantmentClass("enchantaddon-testenchant", "Universal/enchantaddon-testenchant.json", typeof(TestEnchantment)) == true) count++;
+            if (sapi.EnchantAccessor().RegisterEnchantmentClass("enchantaddon-testenchant", "Universal/enchantaddon-testenchant.json", typeof(TestEnchant)) == true) count++;
             // You should modify the notification to your mod
             sapi.Logger.Notification("[EnchantAddon] Registered {0} Enchantment classes to the EnchantmentRegistry.", count);
         }
