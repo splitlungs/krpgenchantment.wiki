@@ -7,9 +7,12 @@ Accessing the API is available to all of your mods once it's a code dependency a
 # Setup
 Note: This guide assumed you have at least some code experience. 
 
-## 1. Setup your mod project as per the VS Modding Wiki.
+## 1. Setup your mod project 
+Follow directions as per the VS Modding Wiki for setting up your development environment
 https://wiki.vintagestory.at/Special:MyLanguage/Modding:Setting_up_your_Development_Environment
-## 2. Download and extract KRPG Enchantment to your computer, then add "krpgenchantment.dll" as a Project Reference to your .csproj file:
+
+## 2. Extract DLL
+Download and extract KRPG Enchantment to your computer, then add "krpgenchantment.dll" as a Project Reference to your .csproj file:
 ```xml
     <Reference Include="krpgenchantment">
       <HintPath>path\to\unpacked\mods\krpgenchantment_1.0.0\krpgenchantment.dll</HintPath>
@@ -28,7 +31,8 @@ Or you can add via GUI (example in MS Visual Studio):
 
 
 
-## 3. Add your reference in a script, and use like any other VS API function.
+## 3. Referencing the API
+Simple add the `KRPGLib.Enchantment.API` reference in a script, and use like any other VS API function.
 Example:
 ```cs
 using Vintagestory.API.Common;
@@ -51,7 +55,9 @@ namespace enchantaddon
 }
 ```
 
-4. Add an Enchantment
+## 4. Add an Enchantment
+Create a new C# script file in your project called `TestEnchant.cs`.
+Example:
 ```cs
 using System;
 using System.Collections.Generic;
@@ -109,3 +115,4 @@ namespace enchantaddon
     }
 }
 ```
+There are many core components of the Enchantment script, and failure to configure them properly may cause problems. You should familiarize yourself with the Enchantment and IEnchantment classes, as well as look at other example Enchantments in the source code [here](https://github.com/splitlungs/krpgenchantment/tree/master/krpgenchantment/src/Enchantments).
