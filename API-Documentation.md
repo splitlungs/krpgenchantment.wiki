@@ -30,7 +30,7 @@ Or you can add via GUI (example in MS Visual Studio):
 
 ## 3. Add your reference in a script, and use like any other VS API function.
 Example:
-```
+```cs
 using Vintagestory.API.Common;
 using KRPGLib.Enchantment.API;
 using Vintagestory.GameContent;
@@ -51,4 +51,4 @@ namespace enchantaddon
 }
 ```
 
-
+4. Add an Enchantment
