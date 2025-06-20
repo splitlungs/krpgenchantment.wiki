@@ -25,7 +25,7 @@ Configuration options work as described here
 `Version`: Defines the current version of the configuration file. This is used by the system to migrate settings. It is not recommended to change the value here, as it may cause issues. If you need to reset your config file, it's probably better to delete it and let the system generate a new one.
 
 
-Example Config (KRPGEnchantment_Recipe_Config.json)
+Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
 ```json
 {
   "MaxEnchantsPerItem": 4,
