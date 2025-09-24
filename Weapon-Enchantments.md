@@ -81,5 +81,5 @@ All Enchantments follow the same format
 **Poison**:
 * Code: "poison"
 * Name: "Poison"
-* Power: (int32) Multiplies the time spent poisoned.
-* Effect: The target becomes wracked with pain, taking Injury damage over time.
+* Power: (int32) Multiplies the time spent poisoned as well as strength of the damage.
+* Effect: The target becomes wracked with pain, taking Injury damage to health and satiety over time.
