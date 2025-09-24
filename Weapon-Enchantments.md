@@ -23,28 +23,28 @@ All Enchantments follow the same format
 * Code: "flaming"
 * Name: "Flaming"
 * Power: (int32) Adds to the effect total.
-* Effect: Deals 1-6 Fire damage.
+* Effect: Deals 1-3 Fire damage.
 * Overwrites: "Healing"
 
 **Frost**:
 * Code: "frost"
 * Name: "Frost"
 * Power: (int32) Adds to the effect total.
-* Effect: Deals 1-6 Cold damage.
+* Effect: Deals 1-3 Cold damage.
 * Overwrites: "Healing"
 
 **Harming**:
 * Code: "harming"
 * Name: "Harming"
 * Power: (int32) Adds to the effect total.
-* Effect: Deals 1-6 Injury damage.
+* Effect: Deals 1-3 Injury damage.
 * Overwrites: "Healing"
 
 **Healing**:
 * Code: "healing"
 * Name: "Healing"
 * Power: (int32) Adds to the effect total.
-* Effect: Heals 1-6 damage.
+* Effect: Heals 1-3 damage.
 * Overwrites: "Flaming", "Frost", "Harming", "Shocking"
 
 **Igniting**:
@@ -69,7 +69,7 @@ All Enchantments follow the same format
 * Code: "shocking"
 * Name: "Shocking"
 * Power: (int32) Adds to the effect total.
-* Effect: Deals 1-6 Electric damage.
+* Effect: Deals 1-3 Electric damage.
 * Overwrites: "Healing"
 
 **Pit**:
