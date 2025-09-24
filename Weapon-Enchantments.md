@@ -50,7 +50,7 @@ All Enchantments follow the same format
 **Igniting**:
 * Code: "igniting"
 * Name: "Igniting"
-* Power: (int32) Multiplies the chance that the effect will take hold.
+* Power: (int32) Multiplies the time spent ignited.
 * Effect: The target ignites in flame, taking damage over time.
 
 **Knockback**:
@@ -77,3 +77,9 @@ All Enchantments follow the same format
 * Name: "Pit"
 * Power: (int32) Multiplies the size of the effect.
 * Effect: Creates a 1x1x1 pit under the target. Only works on sand/gravel/soil.
+
+**Poison**:
+* Code: "poison"
+* Name: "Poison"
+* Power: (int32) Multiplies the time spent poisoned.
+* Effect: The target becomes wracked with pain, taking Injury damage over time.
