@@ -156,7 +156,7 @@ Modifiers = new EnchantModifiers()
 ```
 You should also decide what kind of Trigger will be used to call the code in your Enchantment.
 
-By default, there are a few pre-configured trigger types. "OnAttack", "OnHit", and "OnTick".
+By default, there are a few pre-configured trigger types. "OnAttack", "OnHit", "OnEquip", and "OnTick".
 
 However, you can setup any type of trigger you want, and call it through the generic `OnTrigger` invoker through the API:
 
