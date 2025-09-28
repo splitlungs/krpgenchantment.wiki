@@ -1,5 +1,12 @@
 # Frequently Asked Questions
 
+***
+
+Q: X enchantment is having a problem. What do I do?
+
+A: Disable the Enchantment by editing its config file inyour ~\VintagestoryData\ModConfig\KRPGEnchantment\` directory, then please report via the Issues tab or the Discord thread. Be sure to include your client-main.log and server-main.log with the report.
+
+***
 
 ***
 
