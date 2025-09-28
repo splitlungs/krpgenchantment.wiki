@@ -2,12 +2,6 @@
 
 ***
 
-Q: X enchantment is having a problem. What do I do?
-
-A: Disable the Enchantment by editing its config file in your `~\VintagestoryData\ModConfig\KRPGEnchantment\` directory, then please report via the Issues tab or the Discord thread. Be sure to include your client-main.log and server-main.log with the report.
-
-***
-
 Q: How do I spawn in Enchanter's Manuals?
 
 A: Enchanter's Manuals are custom to the reader, and cannot be spawned in through a creative inventory. You must spawn in an appropriate trader, such as the Treasure Hunter, and purchase from them to have it generate proper journal data for the reader.
@@ -17,6 +11,12 @@ A: Enchanter's Manuals are custom to the reader, and cannot be spawned in throug
 Q: Why aren't my Enchantments working, or why are they being enchanted to items that they shouldn't be on?
 
 A: There may be an issue with your Enchantment config files. Please delete the `~\VintagestoryData\ModConfig\KRPGEnchantment\Enchantments` directory from your server, and restart it to generate new Enchantment configs.
+
+***
+
+Q: An enchantment is still having a problem after resetting its config. What do I do?
+
+A: Disable the Enchantment by editing its config file in your `~\VintagestoryData\ModConfig\KRPGEnchantment\` directory, then please report via the Issues tab or the Discord thread. Be sure to include your client-main.log and server-main.log with the report.
 
 ***
 
