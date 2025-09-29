@@ -19,3 +19,5 @@ Ex: /krpg enchantment add frost 5
 Ex: /krpg e remove pit
 
 - `/krpg e removeall`: Removes all enchantments on from the item in your MAIN HAND slot
+
+- `/krpg enchantment version`: Shows the version the loaded KRPG Enchantment mod
