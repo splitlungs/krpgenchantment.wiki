@@ -10,11 +10,11 @@ Requires ControlServer privilege or Give privilege, depending on the command.
 - /krpg enchantment: Root command for KRPG Enchantment
 - /krpg enchantment list: List all loaded Enchantments on the server
 - /krpg enchantment reload: Reload the the config from file
-- /krpg enchantment add <string> <int>: Adds a specific enchantment to the item in your MAIN HAND slot. 
+- /krpg enchantment add $enchant $power: Adds a specific enchantment to the item in your MAIN HAND slot. Overwrites duplicate enchantments.
 
 Ex: /krpg enchantment add frost 5
 
-- /krpg enchantment remove <string>: Removes the provided enchantment from the item in your MAIN HAND slot.
+- /krpg enchantment remove $enchant: Removes the provided enchantment from the item in your MAIN HAND slot.
 
 Ex: /krpg e remove pit
 
