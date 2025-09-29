@@ -3,13 +3,13 @@
 Requires ControlServer privilege or Give privilege, depending on the command.
 
 - `/krpg`: Root command for all KRPG mods
-- `/krpg reload`: Reloads all KRPG mods from config
+- `/krpg reload`: Reloads all KRPG mods from config. Risky to do at runtime.
 - `/krpg version`: Shows the version of all loaded KRPG mods
 
 
 - `/krpg enchantment`: Root command for KRPG Enchantment
 - `/krpg enchantment list`: List all loaded Enchantments on the server
-- `/krpg enchantment reload`: Reload the the config from file
+- `/krpg enchantment reload`: Reload the the config from file. Risky to do at runtime.
 - `/krpg enchantment add $enchant $power`: Adds a specific enchantment to the item in your MAIN HAND slot. Overwrites duplicate enchantments.
 
 Ex: /krpg enchantment add frost 5
