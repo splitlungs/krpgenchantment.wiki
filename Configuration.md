@@ -12,7 +12,7 @@ All config options work as described below:
 
 `MaxEnchantsByCategory`: Defines the maximum amount of an enchantment in the specific category on a single item. -1 disables any limits.
 
-`LegacyReagentPotential`: Disables the new Reagent Power system, in favor of the pre-1.0.0 'Potential' values when determining the max level enchantment a reagent can be used for.
+`LegacyReagentPotential`: Disables the new Reagent Charge system, in favor of the pre-1.0.0 'Potential' values when determining the max level enchantment a reagent can be used for.
 
 `ChargeReagentHours`: Sets the amount of time to perform a reagent charge in hours.
 
@@ -20,7 +20,7 @@ All config options work as described below:
 
 `ChargePerGear`: Sets the amount of charge a single gear will provide to a reagent in the charging table.
 
-`ValidReagents`: The list of default Reagent items that will work with a Generic EnchantingRecipe. Overriden by an explicit "reagent" ingredient in an Explicit EnchantingRecipe. Can be set as { "domain:code": qty } where "qty" is the amount of the item required to validate the recipe.
+`ValidReagents`: The list of default Reagent items that will work be used in the Charging and Enchanting tables. Defines the item and quantity required to enchant an item, and the maximum amount of that item that can be charged at once.
 
 `Debug`: Enables debug log in the server-main and client-main log files. Don't enable this unless if you want a lot of spam in your logs.
 
