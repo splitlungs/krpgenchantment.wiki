@@ -10,7 +10,11 @@ A: Enchanter's Manuals are custom to the reader, and cannot be spawned in throug
 
 Q: Why aren't my Enchantments working, or why are they being enchanted to items that they shouldn't be on?
 
-A: There may be an issue with your Enchantment config files. Please delete the `~\VintagestoryData\ModConfig\KRPGEnchantment\Enchantments` directory from your server, and restart it to generate new Enchantment configs.
+A: First, confirm that you are using the latest version of the Enchantments mod that is appropriate for your version of Vintage Story.
+
+There may also be an issue with your Enchantment config files. You can reset them by deleting the `~\VintagestoryData\ModConfig\KRPGEnchantment\Enchantments` directory from your server, and restart it to generate new Enchantment configs.
+
+You can also set "Debug: true" in the `KRPGEnchantment_Config.json` file to get more information.
 
 ***
 
