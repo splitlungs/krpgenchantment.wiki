@@ -8,7 +8,7 @@ A: Enchanter's Manuals are custom to the reader, and cannot be spawned in throug
 
 ***
 
-**Q: Why aren't my Enchantments working, or why are they being enchanted to items that they shouldn't be on?**
+### **Q: Why aren't my Enchantments working, or why are they being enchanted to items that they shouldn't be on?**
 
 A: First, confirm that you are using the latest version of the Enchantments mod that is appropriate for your version of Vintage Story.
 
@@ -18,13 +18,13 @@ You can also set "Debug: true" in the `KRPGEnchantment_Config.json` file to get 
 
 ***
 
-**Q: An enchantment is still having a problem after resetting its config. What do I do?**
+### **Q: An enchantment is still having a problem after resetting its config. What do I do?**
 
 A: Disable the Enchantment by editing its config file in your `~\VintagestoryData\ModConfig\KRPGEnchantment\` directory, then please report via the Issues tab or the Discord thread. Be sure to include your client-main.log and server-main.log with the report.
 
 ***
 
-**Q: How do I enchant an item?**
+### **Q: How do I enchant an item?**
 
 A: In order to enchant an item, you will need an Enchanting Table and a Charging Table, which can be crafted in your inventory. Once you have placed you Enchanting Table and the Charging table, you will need a Reagent and at least 1 Temporal Gear, as well as an item to be enchanted.
 
@@ -36,7 +36,7 @@ Typically, an item can only hold so many enchantments, so choose wisely!
 
 ***
 
-**Q: Where do I find Altars, or how can I craft them?**
+### **Q: Where do I find Altars, or how can I craft them?**
 
 A: Altars are a default Vintage Story item that is found in certain ruins, but can be found through other ruins mods like [Better Ruins](https://mods.vintagestory.at/betterruins) and [Ancient Dungeons](https://mods.vintagestory.at/thedungeon).
 
