@@ -34,5 +34,12 @@ Finally, place the charged Reagent into your Enchanting Table with the item you 
 
 Typically, an item can only hold so many enchantments, so choose wisely!
 
+***
+
+**Q: Where do I find Altars, or how can I craft them?**
+
+A: Altars are a default Vintage Story item that is found in certain ruins, but can be found through other ruins mods like [Better Ruins](https://mods.vintagestory.at/betterruins) and [Ancient Dungeons](https://mods.vintagestory.at/thedungeon).
+
+If you wish to craft one, you can do so with the [Age of Confession](https://mods.vintagestory.at/ageofconfession) mod. I do not currently plan to make a recipe for this table, so if you want to craft it, this will be required.
 
 ***
