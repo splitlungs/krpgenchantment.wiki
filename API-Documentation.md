@@ -96,6 +96,7 @@ namespace enchantaddon
             ValidToolTypes = new List<string>() {
                 "Container",
                 "Accessory",
+                "Armor-Head", "Armor-Body", "Armor-Legs",
                 "ArmorHead", "ArmorBody", "ArmorLegs",
                 "Shield",
                 "Chisel", "Hammer", "Hoe", "Meter", "Pickaxe", "Probe", "Saw", "Scythe", "Shears", "Shovel", "Sickle", "Wrench",
@@ -136,6 +137,7 @@ MaxTier = 5; // The maximum tier that can be enchanted to an item.
 ValidToolTypes = new List<string>() {
     "Container",
     "Accessory",
+    "Armor-Head", "Armor-Body", "Armor-Legs",
     "ArmorHead", "ArmorBody", "ArmorLegs",
     "Shield",
     "Chisel", "Hammer", "Hoe", "Meter", "Pickaxe", "Probe", "Saw", "Scythe", "Shears", "Shovel", "Sickle", "Wrench",
