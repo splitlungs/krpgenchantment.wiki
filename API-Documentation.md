@@ -113,6 +113,7 @@ namespace enchantaddon
             {
                 {"PowerMultiplier", 1.0f }
             };
+            Version = 1.0f;
         }
         public override void OnAttack(EnchantmentSource enchant, ref EnchantModifiers parameters)
         {
@@ -155,6 +156,8 @@ Modifiers = new EnchantModifiers()
 {
     {"PowerMultiplier", 1.0f }
 };
+// Set your version. This is how you can push updates to your configs from default. Any value less than 1.00 will force a reset of the config
+Version = 1.0f;
 ```
 You should also decide what kind of Trigger will be used to call the code in your Enchantment.
 
