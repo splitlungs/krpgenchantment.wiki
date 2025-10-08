@@ -1,6 +1,7 @@
 # Chat Commands
 
 Requires ControlServer privilege or Give privilege, depending on the command.
+Replace anything starting with $ with your own information.
 
 - `/krpg`: Root command for all KRPG mods
 - `/krpg reload`: Reloads all KRPG mods from config. Risky to do at runtime.
