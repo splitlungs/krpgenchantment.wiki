@@ -2,6 +2,8 @@
 
 All config options work as described below:
 
+`EnchantTickMs`: Defines how frequently each Enchantment Entity Behavior ticks over its Tick Registry. Higher values will reduce server load, but may cause delays in Enchantment processing.
+
 `MaxEnchantsPerItem`: The maximum amount of enchants which can be written to an item via an Enchanting Table
 
 `EnchantTimeHours`: The number of in-game Hours required to enchant an item. This is derived from each Enchanting Recipe by default, or can be overridden here. -1 or less disables override.
@@ -22,6 +24,8 @@ All config options work as described below:
 
 `ValidReagents`: The list of default Reagent items that will work be used in the Charging and Enchanting tables. Defines the item and quantity required to enchant an item, and the maximum amount of that item that can be charged at once.
 
+`ResetEnchantConfigs`: Reloads all Enchantment config files from default at the next restart, then resets to false.
+
 `Debug`: Enables debug log in the server-main and client-main log files. Don't enable this unless if you want a lot of spam in your logs.
 
 `Version`: Defines the current version of the configuration file. This is used by the system to migrate settings. It is not recommended to change the value here, as it may cause issues. If you need to reset your config file, it's probably better to delete it and let the system generate a new one.
@@ -31,6 +35,7 @@ All config options work as described below:
 Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
 ```json
 {
+  "EntityTickMs": 250,
   "MaxEnchantsPerItem": 4,
   "EnchantTimeHours": 1.0,
   "LatentEnchantResetDays": 7.0,
@@ -56,7 +61,8 @@ Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
     "game:gem-diamond-rough": 1,
     "game:gem-olivine_peridot-rough": 1
   },
+  "ResetEnchantConfigs": false,
   "Debug": true,
-  "Version": 1.0
+  "Version": 1.02
 }
 ```
