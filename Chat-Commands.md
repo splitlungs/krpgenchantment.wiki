@@ -9,6 +9,8 @@ Replace anything starting with $ with your own information.
 
 
 - `/krpg enchantment`: Root command for KRPG Enchantment
+- `/krpg enchantment latentreset`: Resets all latent enchantments on held item, allowing it to generate new latent enchants when assessed in an Enchanting Table.
+- `/krpg enchantment learnall`: Learns all Enchanter's Manual journal entries for the calling player.
 - `/krpg enchantment list`: List all loaded Enchantments on the server
 - `/krpg enchantment reload`: Reload the the config from file. Risky to do at runtime.
 - `/krpg enchantment add $enchant $power`: Adds a specific enchantment to the item in your MAIN HAND slot. Overwrites duplicate enchantments.
