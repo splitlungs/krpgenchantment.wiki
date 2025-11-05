@@ -2,6 +2,12 @@
 
 ***
 
+### **Q: What do the Enchanter's Manuals do?**
+
+A: Enchanter's Manuals teach the reading player how to translate the runes on the enchantment selection box in the Enchanting Table. You can see which ones you have learned in the J journal menu. Once you have learned an Enchantment, it will appear as plain text in the Enchanting Table GUI when you select the appropriate button during enchantment.
+
+***
+
 ### **Q: How do I spawn in Enchanter's Manuals?**
 
 A: Enchanter's Manuals are custom to the reader, and cannot be spawned in through a creative inventory. You must spawn in an appropriate trader, such as the Treasure Hunter, and purchase from them to have it generate proper journal data for the reader.
