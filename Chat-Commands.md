@@ -13,7 +13,7 @@ Replace anything starting with $ with your own information.
 
 Ex: "/krpg e charge 5"
 
-If you do not provide a $charge value or use 0, then it will attempt to remove any charge.
+If you do not provide a charge value or use 0, then it will attempt to remove any charge.
 
 Ex: "/krpg e charge"
 
