@@ -6,7 +6,7 @@ All config options work as described below:
 
 `MaxEnchantsPerItem`: The maximum amount of enchants which can be written to an item via an Enchanting Table
 
-`EnchantTimeHours`: The number of in-game Hours required to enchant an item. This is derived from each Enchanting Recipe by default, or can be overridden here. -1 or less disables override.
+`EnchantTimeHours`: Sets the amount of time to perform an enchantment in in-game hours. -1 disables the override.
 
 `LatentEnchantResetDays`: The amount of in-game days before the item rolls new possible enchantments.
 
