@@ -60,28 +60,47 @@ Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
 
 ## Description
 
+Inside of your `VintagestoryData\ModConfig\KRPGEnchantment\Enchantments` directory, you will find all of the configuration files for each Enchantment, sorted into categories. Changes to these files may cause unexpected behavior, but allow you granular control on how each enchantment behaves. The files are **server authoritative**.
+
+- **Enabled**: Default is "true". Setting this to "false" will disable the enchantment.
+- **Code**: The in-game identifier for this enchantment. Do not change unless you know what you're doing.
+- **Category**: The "Category" is a string value that is used to group certain enchantments together for arbitrary uses, such as "MaxEnchantsByCategory" in the KRPGEnchantment_Config.json file. Do not change this value unless you know what you're doing.
+- **LoreCode**: The Enchanter's Manual lore data page in the language configs. Do not change this value unless you know what you're doing.
+- **LoreChapterID**: The index ID of the associated Enchanter's Manual lore config. Do not change this value unless you know what you're doing.
+- **MaxTier**: The maximum tier that the Enchanting Table will allow to be written to an item. Values higher than 5 may cause unexpected results.
+- **ValidToolTypes**: This list of "types" is used to define which items can receive this enchantment. This can be used to selectively enable or disable a certain enchantment on a specific item type. The mod will attempt to check the item's "ToolType" first, then its "ClothesCategory", then its short code path (without domain). This value should not be changed if you don't know what you're doing.
+- **Modifiers**: A custom collection of Key/Value pairs that can be used to modify how the Enchantment behaves in game. This collection can be different for each enchantment, and modify them may cause vastly different results. Often used to change multipliers for the strength of the enchantment. If you feel that a specific enchantment is too weak or strong, you can often resolve that here. It is not recommended to change any of the "keys" and only the "values". If you don't know what you're doing, don't touch this.
+- **Version**: Defines the current version of the configuration file. This is used by the system to migrate settings. It is not recommended to change the value here, as it may cause issues. If you need to reset your config file, it's probably better to delete it and let the system generate a new one.
+
 ## Example
 
 ```json
 {
   "Enabled": true,
-  "Code": "protection",
-  "Category": "ResistDamage",
-  "LoreCode": "enchantment-protection",
-  "LoreChapterID": 10,
+  "Code": "myenchant",
+  "Category": "Universal",
+  "LoreCode": "enchantment-myenchant",
+  "LoreChapterID": 99,
   "MaxTier": 5,
   "ValidToolTypes": [
-    "Armor-Head",
-    "Armor-Body",
-    "Armor-Legs",
-    "ArmorHead",
-    "ArmorBody",
-    "ArmorLegs",
-    "Shield"
+    "Container",
+    "Accessory",
+    "Armor-Head", "Armor-Body", "Armor-Legs",
+    "ArmorHead", "ArmorBody", "ArmorLegs",
+    "Shield",
+    "Chisel", "Hammer", "Hoe", "Meter", "Pickaxe", "Probe", "Saw", "Scythe", "Shears", "Shovel", "Sickle", "Wrench",
+    "Knife", "Axe",
+    "Club", "Sword",
+    "Spear",
+    "Bow", "Sling",
+    "Drill",
+    "Halberd", "Mace", "Pike", "Polearm", "Poleaxe", "Staff", "Warhammer",
+    "Javelin",
+    "Crossbow", "Firearm",
+    "Wand"
   ],
   "Modifiers": {
-    "DamageResist": "bluntattack;piercingattack;slashingattack;",
-    "PowerMultiplier": 0.1
+    "PowerMultiplier": 1.0
   },
   "Version": 1.0
 }
