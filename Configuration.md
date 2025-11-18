@@ -1,4 +1,6 @@
-# Description
+# KRPGEnchantment_Config
+
+## Description
 
 All config options work as described below:
 
@@ -30,7 +32,7 @@ All config options work as described below:
 
 `Version`: Defines the current version of the configuration file. This is used by the system to migrate settings. It is not recommended to change the value here, as it may cause issues. If you need to reset your config file, it's probably better to delete it and let the system generate a new one.
 
-# Example
+## Example
 
 Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
 ```json
