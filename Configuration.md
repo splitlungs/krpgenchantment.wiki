@@ -2,7 +2,7 @@
 
 ## Description
 
-Inside of your `VintagestoryData\ModConfig\KRPGEnchantment\` directory, you will find the primary system configuration file named `KRPGEnchantment_Config.json`. You can use all of 
+Inside of your `VintagestoryData\ModConfig\KRPGEnchantment\` directory, you will find the primary system configuration file named `KRPGEnchantment_Config.json`. This file is *server authoritative*.
 
 - **EnchantTickMs**: Defines how frequently each Enchantment Entity Behavior ticks over its Tick Registry. Higher values will reduce server load, but may cause delays in Enchantment processing.
 
