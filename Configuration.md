@@ -11,7 +11,7 @@ Inside of your `VintagestoryData\ModConfig\KRPGEnchantment\` directory, you will
 - **MaxLatentEnchants**: Maximum number of possible enchantments that can be chosen from in enchanting table.
 - **MaxEnchantsByCategory**: Defines the maximum amount of an enchantment in the specific category on a single item. -1 disables any limits.
 - **LegacyReagentPotential**: Disables the new Reagent Charge system, in favor of the pre-1.0.0 'Potential' values when determining the max level enchantment a reagent can be used for.
-- **ChargeReagentHours**: Sets the amount of time to perform a reagent charge in hours.
+- **ChargeReagentHours**: Sets the amount of time to perform a reagent charge in in-game hours.
 - **MaxReagentCharge**: Sets the maximum charge that a reagent can be charged to.
 - **ChargePerGear**: Sets the amount of charge a single gear will provide to a reagent in the charging table.
 - **ValidReagents**: The list of default Reagent items that will work be used in the Charging and Enchanting tables. Defines the item and quantity required to enchant an item, and the maximum amount of that item that can be charged at once.
