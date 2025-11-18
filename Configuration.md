@@ -1,10 +1,10 @@
-## Description
+# Description
 
 All config options work as described below:
 
-# `EnchantTickMs`: Defines how frequently each Enchantment Entity Behavior ticks over its Tick Registry. Higher values will reduce server load, but may cause delays in Enchantment processing.
+### `EnchantTickMs`: Defines how frequently each Enchantment Entity Behavior ticks over its Tick Registry. Higher values will reduce server load, but may cause delays in Enchantment processing.
 
-# `MaxEnchantsPerItem`: The maximum amount of enchants which can be written to an item via an Enchanting Table
+### `MaxEnchantsPerItem`: The maximum amount of enchants which can be written to an item via an Enchanting Table
 
 `EnchantTimeHours`: Sets the amount of time to perform an enchantment in in-game hours. -1 disables the override.
 
