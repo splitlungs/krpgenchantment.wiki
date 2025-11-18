@@ -4,7 +4,7 @@
 
 Inside of your `VintagestoryData\ModConfig\KRPGEnchantment\` directory, you will find the primary system configuration file named `KRPGEnchantment_Config.json`. This file is **server authoritative**.
 
-- **EnchantTickMs**: Defines how frequently each Enchantment Entity Behavior ticks over its Tick Registry. Higher values will reduce server load, but may cause delays in Enchantment processing.
+- **EnchantTickMs**: Defines how frequently each Enchantment Entity Behavior ticks over its Tick Registry, which triggers any registered Tick type enchantments. Higher values will reduce server load, but may cause delays in Enchantment processing.
 - **MaxEnchantsPerItem**: The maximum amount of enchants which can be written to an item via an Enchanting Table
 - **EnchantTimeHours**: Sets the amount of time to perform an enchantment in in-game hours.
 - **LatentEnchantResetDays**: The amount of in-game days before the item rolls new possible enchantments.
