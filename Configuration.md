@@ -68,3 +68,9 @@ Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
   "Version": 1.02
 }
 ```
+
+# Enchantments
+
+## Description
+
+## Example
