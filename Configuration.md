@@ -74,6 +74,8 @@ Inside of your `VintagestoryData\ModConfig\KRPGEnchantment\Enchantments` directo
 
 ## Example
 
+Example Config (KRPGEnchantment/Enchantments/Universal/myenchant.json). There will be a number of directories to choose from, based on the enchantment type for the sake of organization. The actual save location of the file is defined when an enchantment is registered during server startup.
+
 ```json
 {
   "Enabled": true,
