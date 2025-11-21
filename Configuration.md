@@ -44,7 +44,10 @@ Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
   "LegacyReagentPotential": false,
   "ChargeReagentHours": 1.0,
   "MaxReagentCharge": 5,
-  "ChargePerGear": 1.0,
+  "GlobalChargeMultiplier": 1.0,
+  "ReagentChargeComponents": {
+    "game:gear-temporal": 1.0
+  },
   "ValidReagents": {
     "game:gem-emerald-rough": 1,
     "game:gem-diamond-rough": 1,
@@ -52,7 +55,7 @@ Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
   },
   "ResetEnchantConfigs": false,
   "Debug": true,
-  "Version": 1.02
+  "Version": 1.03
 }
 ```
 
