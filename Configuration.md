@@ -16,6 +16,10 @@ Inside of your `VintagestoryData\ModConfig\KRPGEnchantment\` directory, you will
 - **GlobalChargeMultiplier**: Multiplies the charge of ALL components in the Charging Table when applying Charge to a Reagent item.
 - **ReagentChargeComponents**: Defines which items and the amount of Charge 1 of them provides to the Reagent at the Charging Table. Must use AssetLocation format { "domain:code": charge }
 - **ValidReagents**: The list of default Reagent items that will work be used in the Charging and Enchanting tables. Defines the item and quantity required to enchant an item, and the maximum amount of that item that can be charged at once.
+- **ChargeScales**: Defines what the minimum and maximum possible tier enchantment you can receive from a reagent with charge equal to that row.
+Ex: A "Charge: 3" Reagent would provide a Minimum Enchantment tier 2 and a Maximum of tier 3.
+Config Version upgrades will attempt to intelligently scale according to your previously set "MaxReagentCharge", and create as many rows as necessary.
+The formula for this is row auto-generation is `[Min = Ceiling(Charge / 2), Max = Charge]`
 - **ResetEnchantConfigs**: Reloads all Enchantment config files from default at the next restart, then resets to false.
 - **Debug**: Enables debug log in the server-main and client-main log files. Don't enable this unless if you want a lot of spam in your logs.
 - **Version**: Defines the current version of the configuration file. This is used by the system to migrate settings. It is not recommended to change the value here, as it may cause issues. If you need to reset your config file, it's probably better to delete it and let the system generate a new one.
@@ -54,6 +58,13 @@ Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
     "game:gem-diamond-rough": 1,
     "game:gem-olivine_peridot-rough": 1
   },
+  "ChargeScales": [
+    [1,1],
+    [1,2],
+    [2,3],
+    [2,4],
+    [3,5]
+  ]
   "ResetEnchantConfigs": false,
   "Debug": true,
   "Version": 1.03
