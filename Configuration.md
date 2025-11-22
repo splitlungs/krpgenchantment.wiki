@@ -66,8 +66,8 @@ Example Config (KRPGEnchantment/KRPGEnchantment_Config.json)
     [3,5]
   ]
   "ResetEnchantConfigs": false,
-  "Debug": true,
-  "Version": 1.03
+  "Debug": false,
+  "Version": 1.04
 }
 ```
 
