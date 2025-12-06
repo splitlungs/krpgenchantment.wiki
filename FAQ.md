@@ -54,6 +54,7 @@ If you wish to craft one, you can do so with the [Age of Confession](https://mod
 
 A: Any item can be used to store "Charge", and this is referred to as a "Reagent". By default, only the 3 basic gems are configured to be used as Reagents. To add an item to the list of valid reagents, then you must edit your "KRPGEnchantment_Config.json" file on your server (or local computer if it's single-player).
 Each entry into "ValidReagents" defines which item and how many of them are allowed to be used as a Reagent.
+
 Example, using the [Geology Additions](https://mods.vintagestory.at/geologyaddons) mod:
 ```json
   "ValidReagents": {
