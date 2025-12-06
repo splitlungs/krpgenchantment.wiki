@@ -49,3 +49,36 @@ A: Altars are a default Vintage Story item that is found in certain ruins, but c
 If you wish to craft one, you can do so with the [Age of Confession](https://mods.vintagestory.at/ageofconfession) mod. I do not currently plan to make a recipe for this table, so if you want to craft it, this will be required.
 
 ***
+
+### **Q: How do I add new Reagent to KRPG Enchantment?**
+
+A: Any item can be used to store "Charge", and this is referred to as a "Reagent". By default, only the 3 basic gems are configured to be used as Reagents. To add an item to the list of valid reagents, then you must edit your "KRPGEnchantment_Config.json" file on your server (or local computer if it's single-player).
+Each entry into "ValidReagents" defines which item and how many of them are allowed to be used as a Reagent.
+Example, using the [Geology Additions](https://mods.vintagestory.at/geologyaddons) mod:
+```json
+  "ValidReagents": {
+    "game:gem-emerald-rough": 1,
+    "game:gem-diamond-rough": 1,
+    "game:gem-olivine_peridot-rough": 1,
+    "game:gem-corundumruby-rough": 1,
+    "game:gem-corundumsapphire-rough": 1,
+    "game:gem-topazamber-rough": 1,
+    "game:gem-topazblue-rough": 1,
+    "game:gem-topazpink-rough": 1,
+    "game:gem-spinelred-rough": 1,
+    "game:gem-berylaquamarine-rough": 1,
+    "game:gem-berylbixbite-rough": 1,
+    "game:gem-garnetspessartine-rough": 1,
+    "game:gem-garnetuvarovite-rough": 1,
+    "game:gem-garnetalmandine-rough": 1,
+    "game:gem-garnetpyrope-rough": 1,
+    "game:gem-garnetgrossular-rough": 1,
+    "game:gem-garnetandradite-rough": 1,
+    "game:gem-tourmalineschorl-rough": 1,
+    "game:gem-tourmalineverdelite-rough": 1,
+    "game:gem-tourmalinerubellite-rough": 1,
+    "game:gem-tourmalinewatermelon-rough": 1
+  }
+```
+
+***
