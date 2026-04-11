@@ -219,9 +219,9 @@ Each enchantment's LoreCode and LoreChapterID's must match for the Enchanting Ta
 `NOTE: The ID's *ALWAYS* start at 0. This would make the second piece in the list *LoreChapterID: 1*, and so on.`
 ```json
 {
-	"code": "enchantaddon:enchantaddon",
+	"code": "enchantaddon",
 	"title": "enchantaddon:lore-enchantaddon-title",
-	"category": "krpgenchantment:enchantment",
+	"category": "enchantaddon",
 	"pieces": [
 		"enchantaddon:lore-testenchant",
 		"enchantaddon:lore-testenchant2"
@@ -236,9 +236,9 @@ Ex: `assets/enchantaddon/lang/en.json`
 ```json
 {
   "enchantment-enchantaddon-testenchant": "Test Enchant",
-  "loretype-enchantaddon": "Enchanting recipe manual. Teaches you how to identify the properties of an enchantment.",
-  "ingamediscovery-lore-enchantaddon": "Discovered lore 'My Enchanter's Manual'\r\nPart {0} / {1}\r\n<font size=\"20\">Hit J to open your Journal</font>",
-  "lore-enchantaddon-title": "My Enchanter's Manual",
+  "loretype-enchantaddon": "Enchanting manual for the Enchant Addon mod.",
+  "game:ingamediscovery-lore-enchantaddon": "Discovered lore 'Enchant Addon Manual'\r\nPart {0} / {1}\r\n<font size=\"20\">Hit J to open your Journal</font>",
+  "lore-enchantaddon-title": "Enchant Addon Manual",
   "lore-enchantaddon-testenchant": "01. Test Enchant",
   "lore-enchantaddon-testenchant2": "02. Test Enchant 2"
 }
