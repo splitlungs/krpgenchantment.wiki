@@ -1,4 +1,4 @@
-# OBSOLETE - USE API DOCUMENTATION PAGE
+# OBSOLETE - USE THE [API DOCUMENTATION](https://github.com/splitlungs/krpgenchantment/wiki/API-Documentation#tutorial) FOR VERSION 1.0 OR ABOVE
 
 **UPDATED FOR 0.5.0**
 
