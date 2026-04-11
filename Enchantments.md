@@ -42,15 +42,15 @@ All Enchantments follow the same format
 
 **Fast**: 
 * Code: "fast"
-* Name: "fast"
+* Name: "Fast"
 * Power: (int32) Multiplies the strength of the effect.
-* Effect: Increases the drops of a block broken with the enchanted item by 15% (default). Stacks up to +99%.
+* Effect: Increases the walk speed of the wearer by 5%. Stacks up to 4 times.
 
 **Sustaining*: 
 * Code: "sustaining"
 * Name: "Sustaining"
 * Power: (int32) Multiplies the strength of the effect.
-* Effect: Increases the drops of a block broken with the enchanted item by 15% (default). Stacks up to +99%.
+* Effect: Reduces the hunger rate of the wearer by 5%. Stacks up to 4 times.
 
 
 ***
