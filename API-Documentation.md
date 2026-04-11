@@ -90,7 +90,7 @@ namespace enchantaddon
             Code = "enchantaddon-testenchant";
             Category = "Universal";
             LoreCode = "enchantaddon";
-            LoreChapterID = 99;
+            LoreChapterID = 0;
             MaxTier = 5;
             // We should limit which types are allowed and not use all of these
             ValidToolTypes = new List<string>() {
