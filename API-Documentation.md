@@ -243,3 +243,10 @@ Ex: `assets/enchantaddon/lang/en.json`
   "lore-enchantaddon-testenchant2": "02. Test Enchant 2"
 }
 ```
+
+## 9. Test the mod!
+Run CakeBuild, and it should output a zipped mod file in your project's `Releases` directory.
+Simply paste that into your `VintagestoryData/Mods/` directory, and start up your game. Vintage Story should automatically enable it, and make it available for use in a single player world.
+
+If you have any issues getting it to work, please reach out on the official KRPG Enchantment discord thread in the Vintage Story server, or create a new Issue here at GitHub.
+Otherwise, you're ready to upload to the Vintage Story Mod DB site and begin using it on your server! Congratulations!
