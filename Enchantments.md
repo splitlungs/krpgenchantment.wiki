@@ -6,7 +6,7 @@ All Enchantments follow the same format
 
 ***
 
-#Universal Enchantments
+# Universal Enchantments
 
 
 **Durable**: 
