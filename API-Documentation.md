@@ -89,7 +89,7 @@ namespace enchantaddon
             Enabled = true;
             Code = "enchantaddon-testenchant";
             Category = "Universal";
-            LoreCode = "enchantment-enchantaddon-test";
+            LoreCode = "enchantaddon";
             LoreChapterID = 99;
             MaxTier = 5;
             // We should limit which types are allowed and not use all of these
@@ -213,27 +213,33 @@ namespace enchantaddon
 }
 ```
 
-## 7. Add Language (WIP)
-Be sure to config your language file. You should define your "Code" and Lore details.
-Ex:
+## 8. Add Lore 
+Create a new JSON file in `assets/enchantaddon/config/lore/enchantaddon.json` and config the lore chapter addition.
+Each enchantment's LoreCode and LoreChapterID's must match for the Enchanting Table to validate if a player has read the correct Enchanter's Manual to know the enchantment's name.
+`NOTE: The ID's *ALWAYS* start at 0. This would make the second piece in the list *LoreChapterID: 1*, and so on.`
 ```json
 {
-  "enchantment-enchantaddon-testenchant": "Test Enchant",
-  "lore-enchantment-enchantaddon-testenchant": "99. Test Enchant",
+	"code": "enchantaddon:enchantaddon",
+	"title": "enchantaddon:lore-enchantaddon-title",
+	"category": "krpgenchantment:enchantment",
+	"pieces": [
+		"enchantaddon:lore-testenchant",
+		"enchantaddon:lore-testenchant2"
+	]
 }
 ```
 
-## 8. Add Lore Patch (WIP)
-Create a new JSON file in `assets/enchantaddon/patches/game-config-lore.json` and config the lore chapter addition.
+## 8. Add Language
+Add your language files for whatever languages you want to support. Follow Vintage Story standards for creating a new language file.
+You should define your "Code" and Lore details here.
+Ex: `assets/enchantaddon/lang/en.json`
 ```json
-[
-  {
-    "op": "add",
-    "path": "/pieces/-",
-    "value": {
-      "code": "enchantaddon:lore-enchantment-enchantaddon-testenchant"
-    },
-    "file": "game:config/lore/enchantment.json"
-  }
-]
+{
+  "enchantment-enchantaddon-testenchant": "Test Enchant",
+  "loretype-enchantaddon": "Enchanting recipe manual. Teaches you how to identify the properties of an enchantment.",
+  "ingamediscovery-lore-enchantaddon": "Discovered lore 'My Enchanter's Manual'\r\nPart {0} / {1}\r\n<font size=\"20\">Hit J to open your Journal</font>",
+  "lore-enchantaddon-title": "My Enchanter's Manual",
+  "lore-enchantaddon-testenchant": "01. Test Enchant",
+  "lore-enchantaddon-testenchant2": "02. Test Enchant 2"
+}
 ```
