@@ -127,6 +127,13 @@ All Enchantments follow the same format
 # Weapon Enchantments
 
 
+**Accurate**:
+* Code: "accurate"
+* Name: "Accurate"
+* Power: (int32) Multiplies the effect.
+* Effect: Increases ranged weapon accuracy by 20%.
+* NOTE: Effect reduces "aiming difficulty" when using Combat Overhaul by 10%. The effect is ultimately the same, but the behavior is a little different.
+
 **Chilling**: 
 * Code: "chilling"
 * Name: "Chilling"
@@ -203,3 +210,10 @@ All Enchantments follow the same format
 * Name: "Poison"
 * Power: (int32) Multiplies the time spent poisoned as well as strength of the damage.
 * Effect: The target becomes wracked with pain, taking Injury damage to health and satiety over time.
+
+**Quick Draw**:
+* Code: "quickdraw"
+* Name: "Quick Draw"
+* Power: (int32) Multiplies the effect.
+* Effect: Increases the reload and aim speed of ranged weapon by 50%.
+* NOTE: This is currently ONLY for Combat Overhaul. Vanilla VS will not load this enchantment.
