@@ -24,7 +24,7 @@ All Enchantments follow the same format
 
 ***
 
-*Armor Enchantments*
+# Armor Enchantments
 
 
 **Protection**: 
@@ -72,7 +72,7 @@ All Enchantments follow the same format
 
 ***
 
-*Weapon Enchantments*
+# Weapon Enchantments
 
 
 **Chilling**: 
