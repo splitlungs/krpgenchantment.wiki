@@ -1,3 +1,8 @@
+# Enchantments
+
+Below is a detailed list of the available enchantments, and their effects.
+*All values listed here are default. Your server my vary depending on how it is configured.*
+
 All Enchantments follow the same format
 * Code: In-game identifier for the enchantment
 * Name: Human Readable identifier. This shows in GUI.
@@ -5,6 +10,7 @@ All Enchantments follow the same format
 * Overwrites: Enchantments overwritten during Enchanting. All Enchantments overwrite themselves by default.
 
 ***
+
 
 # Universal Enchantments
 
@@ -23,6 +29,32 @@ All Enchantments follow the same format
 
 
 ***
+
+
+# Accessory Enchantments
+
+
+**False Life**: 
+* Code: "falselife"
+* Name: "False Life"
+* Power: (int32) Multiplies the strength of the effect.
+* Effect: Increases the maximum HP of the wearer by 1. Stacks up to 4 times.
+
+**Fast**: 
+* Code: "fast"
+* Name: "fast"
+* Power: (int32) Multiplies the strength of the effect.
+* Effect: Increases the drops of a block broken with the enchanted item by 15% (default). Stacks up to +99%.
+
+**Sustaining*: 
+* Code: "sustaining"
+* Name: "Sustaining"
+* Power: (int32) Multiplies the strength of the effect.
+* Effect: Increases the drops of a block broken with the enchanted item by 15% (default). Stacks up to +99%.
+
+
+***
+
 
 # Armor Enchantments
 
@@ -71,6 +103,26 @@ All Enchantments follow the same format
 
 
 ***
+
+
+# Tool Enchantments
+
+
+**Efficient**: 
+* Code: "efficient"
+* Name: "Efficient"
+* Power: (int32) Multiplies the strength of the effect.
+* Effect: Increases the gathering speed of the enchanted item by 20%.
+
+**Fortunate**: 
+* Code: "fortunate"
+* Name: "Fortunate"
+* Power: (int32) Multiplies the strength of the effect.
+* Effect: Increases the drops of a block broken with the enchanted item by 15%. Stacks up to +99%.
+
+
+***
+
 
 # Weapon Enchantments
 
