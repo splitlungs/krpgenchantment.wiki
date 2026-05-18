@@ -217,3 +217,9 @@ All Enchantments follow the same format
 * Power: (int32) Multiplies the effect.
 * Effect: Increases the reload and aim speed of ranged weapon by 50%.
 * NOTE: This is currently ONLY for Combat Overhaul. Vanilla VS will not load this enchantment.
+
+**Web**:
+* Code: "web"
+* Name: "Web"
+* Power: (int32) Multiplies the number of blocks, and time before it disappears.
+* Effect: Creates a 1x1x1 block of spider web at the target.
