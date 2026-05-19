@@ -223,3 +223,7 @@ All Enchantments follow the same format
 * Name: "Web"
 * Power: (int32) Multiplies the number of blocks, and time before it disappears.
 * Effect: Creates a 1x1x1 block of spider web at the target.
+* Config Options:
+* * "MulXZ", 0.50 - Multiplied by the Tier of enchantment for Horizontal spread. Rounds up.
+* * "MulY", 0.50 - Multiplied by the Tier of enchantment for Vertical spread. Rounds up.
+* * "MulMs", 1000 - Multiplied by the Tier of enchantmen for delay in miliseconds before the web de-spawns.
