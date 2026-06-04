@@ -1,7 +1,7 @@
-Welcome to the krpgenchantment wiki!
+Welcome to the KRPG Enchantment wiki!
 
 Enchantments come in several forms:
-Armor Enchantments,
+Equipment Enchantments,
 Tool Enchantments,
 Weapon Enchantments,
 Universal Enchantments
@@ -23,3 +23,4 @@ All Enchantments follow the same format
 * Name: Human Readable identifier. This shows in GUI.
 * Power: (int32) Value for the strength of the enchantment.
 * Overwrites: Enchantments overwritten during Enchanting. All Enchantments overwrite themselves by default.
+* Notes: Any extra notes to be aware of.
