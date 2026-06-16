@@ -21,6 +21,12 @@ All Enchantments follow the same format
 * Power: (int32) Power 1 provides 20% chance, each level past 1 adds another 10%.
 * Effect: Rolls a % chance to negate item damage.
 
+**Light**: 
+* Code: "light"
+* Name: "Light"
+* Power: (int32) Multiplies the Light Level of the item. Default 4 Light Level per Power.
+* Effect: The item emits a light when worn, held, or out in the world.
+
 **Reversion**: 
 * Code: "reversion"
 * Name: "Reversion"
