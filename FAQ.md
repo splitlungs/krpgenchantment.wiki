@@ -4,7 +4,7 @@
 
 ### **Q: How do I enchant an item?**
 
-*A:* In order to enchant an item, you will need an Enchanting Table and a Charging Table, which can be crafted in your inventory. Once you have placed you Enchanting Table and the Charging table, you will need a Reagent and at least 1 Temporal Gear, as well as an item to be enchanted.
+**A:** In order to enchant an item, you will need an Enchanting Table and a Charging Table, which can be crafted in your inventory. Once you have placed you Enchanting Table and the Charging table, you will need a Reagent and at least 1 Temporal Gear, as well as an item to be enchanted.
 
 Reagents can be configured in the mod's KRPGEnchantment_Config.json file, but by default the mod uses default VS gemstones. The Reagent item must be charged in the Charging Table, using a valid charge components (default: Tempmoral gears) to gain a "Charge" value. This value corresponds to the maximum potential enchantment tier that can be imbued into an item at the Enchanting Table.
 
