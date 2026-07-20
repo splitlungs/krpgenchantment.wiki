@@ -52,7 +52,7 @@ All Enchantments follow the same format
 * Power: (int32) Multiplies the strength of the effect.
 * Effect: Increases the walk speed of the wearer by 5%. Stacks up to 4 times.
 
-**Sustaining*: 
+**Sustaining**: 
 * Code: "sustaining"
 * Name: "Sustaining"
 * Power: (int32) Multiplies the strength of the effect.
@@ -145,12 +145,6 @@ All Enchantments follow the same format
 * Name: "Chilling"
 * Power: (int32) Multiplies the strength of the effect.
 * Effect: Reduces the target's body temp to -10°.
-
-**Death**: (Not Available Yet)
-* Code: "death"
-* Name: "Death"
-* Power: (int32) Multiplies the chance that the effect will take hold.
-* Effect: On hit, the target must make a save or die.
 
 **Flaming**:
 * Code: "flaming"
